@@ -1,0 +1,3910 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Marathon Plan//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Marathon Plan (Apr 25 2027)
+X-WR-TIMEZONE:Europe/Lisbon
+BEGIN:VTIMEZONE
+TZID:Europe/Lisbon
+BEGIN:STANDARD
+DTSTART:19701025T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+TZNAME:WET
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700329T010000
+TZOFFSETFROM:+0000
+TZOFFSETTO:+0100
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+TZNAME:WEST
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:61dceaca-971d-526e-9e6c-b08321fb4dc3@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20261201T121500
+DTEND;TZID=Europe/Lisbon:20261201T133200
+SUMMARY:RUN 6 km easy + calisthenics - W1
+DESCRIPTION:Week 1/21 (Base). Easy 6 km (~5:50-6:20/km\, conversational)\,
+  then calisthenics.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 6 km easy + calisthenics - W1
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9b525f7c-7491-532e-aac1-89f97f1173e1@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20261201T133200
+DTEND;TZID=Europe/Lisbon:20261201T134700
+SUMMARY:LOG: 6 km easy + calisthenics fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 6 km easy + calisthenics fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d732d2ff-356b-5811-9526-55dea4354b7f@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20261202T121500
+DTEND;TZID=Europe/Lisbon:20261202T125600
+SUMMARY:RUN 7 km workout - W1
+DESCRIPTION:Week 1/21 (Base). Fartlek: 2 km WU\, 5 x 1 min hard / 2 min ea
+ sy\, 2 km CD Paces are starting guesses\; adjust by effort.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 7 km workout - W1
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:23af4021-a3e7-57a7-8102-7047b5233291@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20261202T125600
+DTEND;TZID=Europe/Lisbon:20261202T131100
+SUMMARY:LOG: 7 km workout fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 7 km workout fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:23ad47f7-2e66-5fea-ac1b-9bd4abeda3e0@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20261203T121500
+DTEND;TZID=Europe/Lisbon:20261203T132600
+SUMMARY:RUN 5 km recovery + calisthenics - W1
+DESCRIPTION:Week 1/21 (Base). Very easy 5 km\, then calisthenics.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 5 km recovery + calisthenics - W1
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a011be35-5712-5645-9e92-6e5a9c4840be@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20261203T132600
+DTEND;TZID=Europe/Lisbon:20261203T134100
+SUMMARY:LOG: 5 km recovery + calisthenics fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 5 km recovery + calisthenics fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ed3150fb-fba8-5304-8837-06b8fcde715b@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20261205T100000
+DTEND;TZID=Europe/Lisbon:20261205T110500
+SUMMARY:RUN 4 km easy + calisthenics - W1
+DESCRIPTION:Week 1/21 (Base). Easy 4 km straight into calisthenics (legs-l
+ ight).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 4 km easy + calisthenics - W1
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:19e2ce0f-486d-512c-80c2-999e5a5b3548@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20261205T110500
+DTEND;TZID=Europe/Lisbon:20261205T112000
+SUMMARY:LOG: 4 km easy + calisthenics fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 4 km easy + calisthenics fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:46eb634e-b1f0-55ec-b0db-8ca92d831f14@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20261206T080000
+DTEND;TZID=Europe/Lisbon:20261206T092100
+SUMMARY:RUN 13 km LONG - W1
+DESCRIPTION:Week 1/21 (Base). Long run 13 km at easy pace (~6:00-6:30/km).
+  Easy. Carry water. Water only.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 13 km LONG - W1
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eb3c79d7-432b-57ab-896e-82656e90ebba@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20261206T092100
+DTEND;TZID=Europe/Lisbon:20261206T093600
+SUMMARY:LOG: 13 km LONG fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 13 km LONG fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b1555b0b-cd7a-5cb4-8084-b71961ebdbce@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20261207T121500
+DTEND;TZID=Europe/Lisbon:20261207T131900
+SUMMARY:RUN 4 km easy + calisthenics - W2
+DESCRIPTION:Week 2/21 (Base). Easy recovery 4 km after the long run (~5:50
+ -6:20/km)\, then calisthenics.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 4 km easy + calisthenics - W2
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6a79fd9c-1124-52c3-a1f7-81c04cdbb1e5@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20261207T131900
+DTEND;TZID=Europe/Lisbon:20261207T133400
+SUMMARY:LOG: 4 km easy + calisthenics fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 4 km easy + calisthenics fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ddb452d2-7c54-53f4-9219-06db388eed2b@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20261208T121500
+DTEND;TZID=Europe/Lisbon:20261208T130200
+SUMMARY:RUN 8 km workout - W2
+DESCRIPTION:Week 2/21 (Base). Fartlek: 2 km WU\, 6 x 1 min hard / 2 min ea
+ sy\, 2 km CD Paces are starting guesses\; adjust by effort.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 8 km workout - W2
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dab45cfa-130e-511f-8104-1419e016c9c6@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20261208T130200
+DTEND;TZID=Europe/Lisbon:20261208T131700
+SUMMARY:LOG: 8 km workout fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 8 km workout fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:199d3c2d-3490-564e-9dcf-241e0e397962@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20261209T121500
+DTEND;TZID=Europe/Lisbon:20261209T132600
+SUMMARY:RUN 5 km easy + calisthenics - W2
+DESCRIPTION:Week 2/21 (Base). Easy 5 km (~5:50-6:20/km\, conversational)\,
+  then calisthenics.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 5 km easy + calisthenics - W2
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:26268bda-2486-58aa-9b38-3e654f88b24f@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20261209T132600
+DTEND;TZID=Europe/Lisbon:20261209T134100
+SUMMARY:LOG: 5 km easy + calisthenics fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 5 km easy + calisthenics fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9686c9ab-c817-575e-9ac9-d25282bf350a@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20261210T121500
+DTEND;TZID=Europe/Lisbon:20261210T124400
+SUMMARY:RUN 5 km workout - W2
+DESCRIPTION:Week 2/21 (Base). Easy with 6 x 20 s strides (fast but relaxed
+ \, walk back between) Paces are starting guesses\; adjust by effort.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 5 km workout - W2
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b65f04b5-8920-5ced-99cf-bb713ebe5216@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20261210T124400
+DTEND;TZID=Europe/Lisbon:20261210T125900
+SUMMARY:LOG: 5 km workout fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 5 km workout fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0f7eea-4e25-569c-bb2f-8997ccc46803@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20261211T121500
+DTEND;TZID=Europe/Lisbon:20261211T131900
+SUMMARY:RUN 4 km easy + calisthenics - W2
+DESCRIPTION:Week 2/21 (Base). Easy 4 km\, then legs-light calisthenics. Re
+ st day tomorrow.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 4 km easy + calisthenics - W2
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4889621e-4da1-50bb-9e17-ed3c9d7a24a3@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20261211T131900
+DTEND;TZID=Europe/Lisbon:20261211T133400
+SUMMARY:LOG: 4 km easy + calisthenics fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 4 km easy + calisthenics fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:112d6d29-080b-5585-9e23-2cf7f001e92c@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20261213T080000
+DTEND;TZID=Europe/Lisbon:20261213T094000
+SUMMARY:RUN 16 km LONG - W2
+DESCRIPTION:Week 2/21 (Base). Long run 16 km at easy pace (~6:00-6:30/km).
+  Easy. Carry water. Water only.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 16 km LONG - W2
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4d821dc9-4f86-5968-9c58-01cf304d1412@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20261213T094000
+DTEND;TZID=Europe/Lisbon:20261213T095500
+SUMMARY:LOG: 16 km LONG fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 16 km LONG fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:75cbb3b8-c561-58c3-b403-7321331951a3@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20261214T121500
+DTEND;TZID=Europe/Lisbon:20261214T131900
+SUMMARY:RUN 4 km easy + calisthenics - W3
+DESCRIPTION:Week 3/21 (Base). Easy recovery 4 km after the long run (~5:50
+ -6:20/km)\, then calisthenics.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 4 km easy + calisthenics - W3
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:04e422e0-5dcf-52ac-a998-3aed3cc5f7b6@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20261214T131900
+DTEND;TZID=Europe/Lisbon:20261214T133400
+SUMMARY:LOG: 4 km easy + calisthenics fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 4 km easy + calisthenics fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:59fa29b8-e6f6-5ba5-8e17-d3648e2ee6a5@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20261215T121500
+DTEND;TZID=Europe/Lisbon:20261215T130200
+SUMMARY:RUN 8 km workout - W3
+DESCRIPTION:Week 3/21 (Base). Hills: 2 km WU\, 6 x 45 s uphill hard (jog d
+ own)\, 2 km CD Paces are starting guesses\; adjust by effort.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 8 km workout - W3
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b2697eae-eb85-5c0a-9e23-64256d49ed15@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20261215T130200
+DTEND;TZID=Europe/Lisbon:20261215T131700
+SUMMARY:LOG: 8 km workout fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 8 km workout fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:55360d7f-c0c1-559e-88b6-367001096e37@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20261216T121500
+DTEND;TZID=Europe/Lisbon:20261216T132600
+SUMMARY:RUN 5 km easy + calisthenics - W3
+DESCRIPTION:Week 3/21 (Base). Easy 5 km (~5:50-6:20/km\, conversational)\,
+  then calisthenics.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 5 km easy + calisthenics - W3
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a19296a3-6137-5e49-901a-84b280c677d0@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20261216T132600
+DTEND;TZID=Europe/Lisbon:20261216T134100
+SUMMARY:LOG: 5 km easy + calisthenics fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 5 km easy + calisthenics fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:05a96663-5c5e-589d-955e-bf48056a4d8e@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20261217T121500
+DTEND;TZID=Europe/Lisbon:20261217T125000
+SUMMARY:RUN 6 km workout - W3
+DESCRIPTION:Week 3/21 (Base). Easy with 6 x 20 s strides (fast but relaxed
+ \, walk back between) Paces are starting guesses\; adjust by effort.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 6 km workout - W3
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fe1d7870-e146-5275-a3b9-d23ca1f56ade@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20261217T125000
+DTEND;TZID=Europe/Lisbon:20261217T130500
+SUMMARY:LOG: 6 km workout fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 6 km workout fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:57588d7f-b6c7-5f2f-9879-de668b1dfa62@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20261218T121500
+DTEND;TZID=Europe/Lisbon:20261218T132600
+SUMMARY:RUN 5 km easy + calisthenics - W3
+DESCRIPTION:Week 3/21 (Base). Easy 5 km\, then legs-light calisthenics. Re
+ st day tomorrow.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 5 km easy + calisthenics - W3
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d7b58126-5255-5d22-a7e9-88777834cbf3@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20261218T132600
+DTEND;TZID=Europe/Lisbon:20261218T134100
+SUMMARY:LOG: 5 km easy + calisthenics fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 5 km easy + calisthenics fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e9cfa48e-789e-5143-ac71-6c95a214e1b8@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20261220T080000
+DTEND;TZID=Europe/Lisbon:20261220T095300
+SUMMARY:RUN 18 km LONG - W3
+DESCRIPTION:Week 3/21 (Base). Long run 18 km at easy pace (~6:00-6:30/km).
+  Easy. First light fuel test. Fuel target ~30 g carbs/hour.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 18 km LONG - W3
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:06ae4bce-24e3-5e86-8112-f5e7e63755d3@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20261220T095300
+DTEND;TZID=Europe/Lisbon:20261220T100800
+SUMMARY:LOG: 18 km LONG fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 18 km LONG fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a570d0a9-617f-5494-b840-9477dfe4ac13@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20261221T121500
+DTEND;TZID=Europe/Lisbon:20261221T131900
+SUMMARY:RUN 4 km easy + calisthenics - W4
+DESCRIPTION:Week 4/21 (Base). Easy recovery 4 km after the long run (~5:50
+ -6:20/km)\, then calisthenics.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 4 km easy + calisthenics - W4
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ea93de9e-8f9b-501e-950f-f05ea3669e9b@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20261221T131900
+DTEND;TZID=Europe/Lisbon:20261221T133400
+SUMMARY:LOG: 4 km easy + calisthenics fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 4 km easy + calisthenics fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8d8f2e96-952e-5d56-b98e-70718e1f6bed@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20261222T121500
+DTEND;TZID=Europe/Lisbon:20261222T125600
+SUMMARY:RUN 7 km workout - W4
+DESCRIPTION:Week 4/21 (Base). Cutback: easy run + 4 strides Paces are star
+ ting guesses\; adjust by effort.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 7 km workout - W4
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7e253fc8-b8ba-5320-9d19-cbf27c246cb4@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20261222T125600
+DTEND;TZID=Europe/Lisbon:20261222T131100
+SUMMARY:LOG: 7 km workout fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 7 km workout fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:97a9059f-3c37-591c-baf8-0a56ef7f81ec@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20261223T121500
+DTEND;TZID=Europe/Lisbon:20261223T131900
+SUMMARY:RUN 4 km easy + calisthenics - W4
+DESCRIPTION:Week 4/21 (Base). Easy 4 km (~5:50-6:20/km\, conversational)\,
+  then calisthenics.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 4 km easy + calisthenics - W4
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c3f350ba-42a8-5aca-af81-271091d15fb1@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20261223T131900
+DTEND;TZID=Europe/Lisbon:20261223T133400
+SUMMARY:LOG: 4 km easy + calisthenics fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 4 km easy + calisthenics fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1a4facfc-126a-509d-8ad3-90746ba99fdb@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20261224T121500
+DTEND;TZID=Europe/Lisbon:20261224T123800
+SUMMARY:RUN 4 km workout - W4
+DESCRIPTION:Week 4/21 (Base). Cutback: 1 km WU\, 10 min steady (5:30-5:40/
+ km)\, 1 km CD Paces are starting guesses\; adjust by effort.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 4 km workout - W4
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:502e0617-3a2a-598f-822e-5eb5f7a30341@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20261224T123800
+DTEND;TZID=Europe/Lisbon:20261224T125300
+SUMMARY:LOG: 4 km workout fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 4 km workout fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1be3cd22-15bc-5680-b37f-3d28e39e6cee@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20261225T121500
+DTEND;TZID=Europe/Lisbon:20261225T131900
+SUMMARY:RUN 4 km easy + calisthenics - W4
+DESCRIPTION:Week 4/21 (Base). Easy 4 km\, then legs-light calisthenics. Re
+ st day tomorrow.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 4 km easy + calisthenics - W4
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ee32ede4-0981-590b-9c09-2e00e6eb59eb@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20261225T131900
+DTEND;TZID=Europe/Lisbon:20261225T133400
+SUMMARY:LOG: 4 km easy + calisthenics fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 4 km easy + calisthenics fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:075ea212-6548-5230-96fb-1181dfc6558a@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20261227T080000
+DTEND;TZID=Europe/Lisbon:20261227T092800
+SUMMARY:RUN 14 km LONG - W4
+DESCRIPTION:Week 4/21 (Base). Long run 14 km at easy pace (~6:00-6:30/km).
+  Cutback week. Easy. Fuel target ~30 g carbs/hour.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 14 km LONG - W4
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7cb96032-892e-5689-899a-15dac9aa1ed0@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20261227T092800
+DTEND;TZID=Europe/Lisbon:20261227T094300
+SUMMARY:LOG: 14 km LONG fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 14 km LONG fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:330b8767-9cbf-5aae-b78d-9555d901b37f@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20261228T121500
+DTEND;TZID=Europe/Lisbon:20261228T131900
+SUMMARY:RUN 4 km easy + calisthenics - W5
+DESCRIPTION:Week 5/21 (Build). Easy recovery 4 km after the long run (~5:5
+ 0-6:20/km)\, then calisthenics.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 4 km easy + calisthenics - W5
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:14c28bd8-0954-52d7-87c8-80414d431416@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20261228T131900
+DTEND;TZID=Europe/Lisbon:20261228T133400
+SUMMARY:LOG: 4 km easy + calisthenics fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 4 km easy + calisthenics fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3e34bf55-8d82-50a2-a6ae-898414bbbd11@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20261229T121500
+DTEND;TZID=Europe/Lisbon:20261229T130200
+SUMMARY:RUN 8 km workout - W5
+DESCRIPTION:Week 5/21 (Build). 2 km WU\, 8 x 1 min @ 10K effort / 90 s jog
+ \, 2 km CD Paces are starting guesses\; adjust by effort.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 8 km workout - W5
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ce8e78c8-df98-5aca-ad44-32158d2558b3@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20261229T130200
+DTEND;TZID=Europe/Lisbon:20261229T131700
+SUMMARY:LOG: 8 km workout fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 8 km workout fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8926089b-988a-5d94-855f-ab535efeb2f4@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20261230T121500
+DTEND;TZID=Europe/Lisbon:20261230T132600
+SUMMARY:RUN 5 km easy + calisthenics - W5
+DESCRIPTION:Week 5/21 (Build). Easy 5 km (~5:50-6:20/km\, conversational)\
+ , then calisthenics.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 5 km easy + calisthenics - W5
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a35a7604-6238-5089-bda3-ec267bc607e3@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20261230T132600
+DTEND;TZID=Europe/Lisbon:20261230T134100
+SUMMARY:LOG: 5 km easy + calisthenics fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 5 km easy + calisthenics fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8c2cf670-fabf-527f-832b-5b21f2ade3cd@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20261231T121500
+DTEND;TZID=Europe/Lisbon:20261231T125000
+SUMMARY:RUN 6 km workout - W5
+DESCRIPTION:Week 5/21 (Build). 2 km WU\, 15 min steady (5:30-5:40/km)\, 1 
+ km CD Paces are starting guesses\; adjust by effort.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 6 km workout - W5
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6293b9be-2107-5497-8a9f-7eb0287ab552@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20261231T125000
+DTEND;TZID=Europe/Lisbon:20261231T130500
+SUMMARY:LOG: 6 km workout fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 6 km workout fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0b043243-fe68-53d2-af18-1f83b52bf1c7@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270101T121500
+DTEND;TZID=Europe/Lisbon:20270101T132600
+SUMMARY:RUN 5 km easy + calisthenics - W5
+DESCRIPTION:Week 5/21 (Build). Easy 5 km\, then legs-light calisthenics. R
+ est day tomorrow.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 5 km easy + calisthenics - W5
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:860be3e0-818d-53d5-8cc3-574ab2e78a4f@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270101T132600
+DTEND;TZID=Europe/Lisbon:20270101T134100
+SUMMARY:LOG: 5 km easy + calisthenics fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 5 km easy + calisthenics fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9be4373e-19c0-51bc-9048-ced0ef4e1b5e@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270103T080000
+DTEND;TZID=Europe/Lisbon:20270103T100600
+SUMMARY:RUN 20 km LONG - W5
+DESCRIPTION:Week 5/21 (Build). Long run 20 km at easy pace (~6:00-6:30/km)
+ . Easy. Fuel target ~30 g carbs/hour.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 20 km LONG - W5
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:299ea10a-1ed2-5024-822c-395b13015f59@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270103T100600
+DTEND;TZID=Europe/Lisbon:20270103T102100
+SUMMARY:LOG: 20 km LONG fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 20 km LONG fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f9e972a8-433e-580f-b8a3-42353485ae03@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270104T121500
+DTEND;TZID=Europe/Lisbon:20270104T131900
+SUMMARY:RUN 4 km easy + calisthenics - W6
+DESCRIPTION:Week 6/21 (Build). Easy recovery 4 km after the long run (~5:5
+ 0-6:20/km)\, then calisthenics.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 4 km easy + calisthenics - W6
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:07848334-64f4-5b2f-a6c0-ee125e4a6f0c@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270104T131900
+DTEND;TZID=Europe/Lisbon:20270104T133400
+SUMMARY:LOG: 4 km easy + calisthenics fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 4 km easy + calisthenics fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:31f9f110-9129-5f0e-9bab-f54dd1fe407b@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270105T121500
+DTEND;TZID=Europe/Lisbon:20270105T130800
+SUMMARY:RUN 9 km workout - W6
+DESCRIPTION:Week 6/21 (Build). 2 km WU\, 5 x 3 min @ 10K-15K effort / 2 mi
+ n jog\, 2 km CD Paces are starting guesses\; adjust by effort.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 9 km workout - W6
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f4722e0e-9001-52e4-9c30-d270b8da239d@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270105T130800
+DTEND;TZID=Europe/Lisbon:20270105T132300
+SUMMARY:LOG: 9 km workout fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 9 km workout fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:780c07b1-3560-599f-8d71-323d164f15fe@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270106T121500
+DTEND;TZID=Europe/Lisbon:20270106T132600
+SUMMARY:RUN 5 km easy + calisthenics - W6
+DESCRIPTION:Week 6/21 (Build). Easy 5 km (~5:50-6:20/km\, conversational)\
+ , then calisthenics.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 5 km easy + calisthenics - W6
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:890607fb-062d-5355-afda-9824824beaee@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270106T132600
+DTEND;TZID=Europe/Lisbon:20270106T134100
+SUMMARY:LOG: 5 km easy + calisthenics fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 5 km easy + calisthenics fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ec5b7c90-eed0-544c-b90a-761db117922c@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270107T121500
+DTEND;TZID=Europe/Lisbon:20270107T125600
+SUMMARY:RUN 7 km workout - W6
+DESCRIPTION:Week 6/21 (Build). 2 km WU\, 20 min steady (5:30-5:40/km)\, 1 
+ km CD Paces are starting guesses\; adjust by effort.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 7 km workout - W6
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d41c069d-9688-56f5-8c4c-5b899ccb7c10@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270107T125600
+DTEND;TZID=Europe/Lisbon:20270107T131100
+SUMMARY:LOG: 7 km workout fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 7 km workout fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:efee19d2-8e63-5198-934b-74e9bb65c830@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270108T121500
+DTEND;TZID=Europe/Lisbon:20270108T132600
+SUMMARY:RUN 5 km easy + calisthenics - W6
+DESCRIPTION:Week 6/21 (Build). Easy 5 km\, then legs-light calisthenics. R
+ est day tomorrow.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 5 km easy + calisthenics - W6
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c249f50a-b409-51cc-8e76-f84f5dabf840@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270108T132600
+DTEND;TZID=Europe/Lisbon:20270108T134100
+SUMMARY:LOG: 5 km easy + calisthenics fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 5 km easy + calisthenics fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:31607e25-0477-5536-8e83-0db14d346bff@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270110T053000
+DTEND;TZID=Europe/Lisbon:20270110T060000
+SUMMARY:Rehearsal breakfast (same as race day) - W6
+DESCRIPTION:Eat the exact race-day breakfast (~2-3 g carbs/kg\, low fiber/
+ fat). Note what and how it sat.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rehearsal breakfast (same as race day) - W6
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:335edd8d-eaa8-5c6a-8e12-a13db7724a51@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270109T200000
+DTEND;TZID=Europe/Lisbon:20270109T201500
+SUMMARY:Prep kit + fuel for tomorrow's rehearsal - W6
+DESCRIPTION:Lay out kit\, pack fuel and drink mix\, set the alarm\, check 
+ the weather.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prep kit + fuel for tomorrow's rehearsal - W6
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ae112fe9-c290-59a5-a84e-5bbda89ebe14@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270110T080000
+DTEND;TZID=Europe/Lisbon:20270110T101200
+SUMMARY:RUN 21 km LONG - DRESS REHEARSAL - W6
+DESCRIPTION:Week 6/21 (Build). Long run 21 km at easy pace (~6:00-6:30/km)
+ . Easy. Fuel target ~45 g carbs/hour. DRESS REHEARSAL: same wake-up time\,
+  same breakfast ~2.5 h before\, same shoes/kit/socks\, same fuel and timin
+ g as race day. Nothing new. Start fueling in the first 30-40 min\, don't w
+ ait.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 21 km LONG - DRESS REHEARSAL - W6
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ff243180-4159-54bf-b346-38fa4c17fd54@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270110T101200
+DTEND;TZID=Europe/Lisbon:20270110T102700
+SUMMARY:LOG: 21 km LONG fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 21 km LONG fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:443f0881-6613-5153-9958-56110e4b6061@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270111T121500
+DTEND;TZID=Europe/Lisbon:20270111T131900
+SUMMARY:RUN 4 km easy + calisthenics - W7
+DESCRIPTION:Week 7/21 (Build). Easy recovery 4 km after the long run (~5:5
+ 0-6:20/km)\, then calisthenics.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 4 km easy + calisthenics - W7
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bbee53a8-99c5-570a-967c-1f317a7fbdbc@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270111T131900
+DTEND;TZID=Europe/Lisbon:20270111T133400
+SUMMARY:LOG: 4 km easy + calisthenics fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 4 km easy + calisthenics fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b39a7617-4d00-5b04-abde-5eff34d22e25@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270112T121500
+DTEND;TZID=Europe/Lisbon:20270112T130800
+SUMMARY:RUN 9 km workout - W7
+DESCRIPTION:Week 7/21 (Build). 2 km WU\, 6 x 3 min @ 10K-15K effort / 2 mi
+ n jog\, 2 km CD Paces are starting guesses\; adjust by effort.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 9 km workout - W7
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7a22b907-834b-5f9f-9b39-c42b789c8fbf@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270112T130800
+DTEND;TZID=Europe/Lisbon:20270112T132300
+SUMMARY:LOG: 9 km workout fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 9 km workout fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ab5c5be0-5c3a-52f4-8f61-d587bcfe0864@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270113T121500
+DTEND;TZID=Europe/Lisbon:20270113T132600
+SUMMARY:RUN 5 km easy + calisthenics - W7
+DESCRIPTION:Week 7/21 (Build). Easy 5 km (~5:50-6:20/km\, conversational)\
+ , then calisthenics.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 5 km easy + calisthenics - W7
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:786fe129-0c62-507f-b36e-3fe3ea39e384@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270113T132600
+DTEND;TZID=Europe/Lisbon:20270113T134100
+SUMMARY:LOG: 5 km easy + calisthenics fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 5 km easy + calisthenics fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6e343534-c1e0-5485-bc88-c2778e4760c0@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270114T121500
+DTEND;TZID=Europe/Lisbon:20270114T125600
+SUMMARY:RUN 7 km workout - W7
+DESCRIPTION:Week 7/21 (Build). 2 km WU\, 22 min steady (5:30-5:40/km)\, 1 
+ km CD Paces are starting guesses\; adjust by effort.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 7 km workout - W7
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:253d8ca5-8fd8-5a28-a25e-58c406410270@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270114T125600
+DTEND;TZID=Europe/Lisbon:20270114T131100
+SUMMARY:LOG: 7 km workout fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 7 km workout fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9f1e4163-10ce-5dc1-b0f7-af5abb2b05a6@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270115T121500
+DTEND;TZID=Europe/Lisbon:20270115T132600
+SUMMARY:RUN 5 km easy + calisthenics - W7
+DESCRIPTION:Week 7/21 (Build). Easy 5 km\, then legs-light calisthenics. R
+ est day tomorrow.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 5 km easy + calisthenics - W7
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fd291c7b-33d9-534b-a6b9-df05a6fa2394@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270115T132600
+DTEND;TZID=Europe/Lisbon:20270115T134100
+SUMMARY:LOG: 5 km easy + calisthenics fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 5 km easy + calisthenics fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:25fba1ea-2fb0-5531-a1df-a9ad1dac4090@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270117T080000
+DTEND;TZID=Europe/Lisbon:20270117T101800
+SUMMARY:RUN 22 km LONG - W7
+DESCRIPTION:Week 7/21 (Build). Long run 22 km at easy pace (~6:00-6:30/km)
+ . Easy. Fuel target ~45 g carbs/hour.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 22 km LONG - W7
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b09b0133-6c96-58bb-90f0-2cd68d6bd473@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270117T101800
+DTEND;TZID=Europe/Lisbon:20270117T103300
+SUMMARY:LOG: 22 km LONG fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 22 km LONG fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ca0584a9-11e7-561f-ab82-1c45629ad7f3@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270118T121500
+DTEND;TZID=Europe/Lisbon:20270118T131900
+SUMMARY:RUN 4 km easy + calisthenics - W8
+DESCRIPTION:Week 8/21 (Build). Easy recovery 4 km after the long run (~5:5
+ 0-6:20/km)\, then calisthenics.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 4 km easy + calisthenics - W8
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:63114ad2-42d4-56f9-a435-d4e1790c93bf@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270118T131900
+DTEND;TZID=Europe/Lisbon:20270118T133400
+SUMMARY:LOG: 4 km easy + calisthenics fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 4 km easy + calisthenics fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:af0193a8-de35-5feb-8be2-5bd3fc4548aa@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270119T121500
+DTEND;TZID=Europe/Lisbon:20270119T125600
+SUMMARY:RUN 7 km workout - W8
+DESCRIPTION:Week 8/21 (Build). Cutback: 2 km WU\, 5 x 1 min fartlek\, 2 km
+  CD Paces are starting guesses\; adjust by effort.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 7 km workout - W8
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9fcb0641-8a8a-5b41-ae85-e6416ca8e03b@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270119T125600
+DTEND;TZID=Europe/Lisbon:20270119T131100
+SUMMARY:LOG: 7 km workout fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 7 km workout fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:61989190-9764-5dd2-ae3c-13386d0fe86d@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270120T121500
+DTEND;TZID=Europe/Lisbon:20270120T131900
+SUMMARY:RUN 4 km easy + calisthenics - W8
+DESCRIPTION:Week 8/21 (Build). Easy 4 km (~5:50-6:20/km\, conversational)\
+ , then calisthenics.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 4 km easy + calisthenics - W8
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7bdeb4e7-e75a-528c-8574-9cd1b29dfcac@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270120T131900
+DTEND;TZID=Europe/Lisbon:20270120T133400
+SUMMARY:LOG: 4 km easy + calisthenics fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 4 km easy + calisthenics fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c26ccea9-0b64-5c70-b501-77eee66d8f55@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270121T121500
+DTEND;TZID=Europe/Lisbon:20270121T123800
+SUMMARY:RUN 4 km workout - W8
+DESCRIPTION:Week 8/21 (Build). Cutback: 1 km WU\, 10 min steady (5:30-5:40
+ /km)\, 1 km CD Paces are starting guesses\; adjust by effort.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 4 km workout - W8
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e71a2f58-5809-5c72-879b-fee6a5644978@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270121T123800
+DTEND;TZID=Europe/Lisbon:20270121T125300
+SUMMARY:LOG: 4 km workout fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 4 km workout fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c69d048b-adcf-54e7-b84d-8a261cbe2cab@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270122T121500
+DTEND;TZID=Europe/Lisbon:20270122T131900
+SUMMARY:RUN 4 km easy + calisthenics - W8
+DESCRIPTION:Week 8/21 (Build). Easy 4 km\, then legs-light calisthenics. R
+ est day tomorrow.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 4 km easy + calisthenics - W8
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0dd67a48-567a-59c6-95a7-926c3b42b1a5@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270122T131900
+DTEND;TZID=Europe/Lisbon:20270122T133400
+SUMMARY:LOG: 4 km easy + calisthenics fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 4 km easy + calisthenics fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b6662bdd-9cf2-5ae7-a697-4fef7e9b91ec@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270124T053000
+DTEND;TZID=Europe/Lisbon:20270124T060000
+SUMMARY:Rehearsal breakfast (same as race day) - W8
+DESCRIPTION:Eat the exact race-day breakfast (~2-3 g carbs/kg\, low fiber/
+ fat). Note what and how it sat.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rehearsal breakfast (same as race day) - W8
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:90ad4970-d654-58e7-a8d8-ed54015ae806@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270123T200000
+DTEND;TZID=Europe/Lisbon:20270123T201500
+SUMMARY:Prep kit + fuel for tomorrow's rehearsal - W8
+DESCRIPTION:Lay out kit\, pack fuel and drink mix\, set the alarm\, check 
+ the weather.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prep kit + fuel for tomorrow's rehearsal - W8
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3c33005d-9ea5-5ffe-9a33-0ee2e9828489@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270124T080000
+DTEND;TZID=Europe/Lisbon:20270124T094000
+SUMMARY:RUN 16 km LONG - DRESS REHEARSAL - W8
+DESCRIPTION:Week 8/21 (Build). Long run 16 km at easy pace (~6:00-6:30/km)
+ . Cutback week. Easy. Fuel target ~45 g carbs/hour. DRESS REHEARSAL: same 
+ wake-up time\, same breakfast ~2.5 h before\, same shoes/kit/socks\, same 
+ fuel and timing as race day. Nothing new. Start fueling in the first 30-40
+  min\, don't wait.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 16 km LONG - DRESS REHEARSAL - W8
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20663fcf-c533-5d2a-b490-73fdb8510f40@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270124T094000
+DTEND;TZID=Europe/Lisbon:20270124T095500
+SUMMARY:LOG: 16 km LONG fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 16 km LONG fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:45ff9929-4793-543e-b0b2-6e90dbc74464@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270125T121500
+DTEND;TZID=Europe/Lisbon:20270125T131900
+SUMMARY:RUN 4 km easy + calisthenics - W9
+DESCRIPTION:Week 9/21 (Build). Easy recovery 4 km after the long run (~5:5
+ 0-6:20/km)\, then calisthenics.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 4 km easy + calisthenics - W9
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5e6a9b62-dfd8-5a50-834f-81b7401bfc21@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270125T131900
+DTEND;TZID=Europe/Lisbon:20270125T133400
+SUMMARY:LOG: 4 km easy + calisthenics fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 4 km easy + calisthenics fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e801c6ed-74b3-527e-bbce-4a20bbd01c4c@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270126T121500
+DTEND;TZID=Europe/Lisbon:20270126T130800
+SUMMARY:RUN 9 km workout - W9
+DESCRIPTION:Week 9/21 (Build). 2 km WU\, 5 x 3 min @ 10K-15K effort / 2 mi
+ n jog\, 2 km CD Paces are starting guesses\; adjust by effort.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 9 km workout - W9
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7fd8510a-171a-5bb7-89cc-30529f52e416@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270126T130800
+DTEND;TZID=Europe/Lisbon:20270126T132300
+SUMMARY:LOG: 9 km workout fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 9 km workout fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:31fda556-2dc3-5c02-a7b5-130be1633c35@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270127T121500
+DTEND;TZID=Europe/Lisbon:20270127T132600
+SUMMARY:RUN 5 km easy + calisthenics - W9
+DESCRIPTION:Week 9/21 (Build). Easy 5 km (~5:50-6:20/km\, conversational)\
+ , then calisthenics.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 5 km easy + calisthenics - W9
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:101ff480-bf24-5718-bbb3-be680351abac@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270127T132600
+DTEND;TZID=Europe/Lisbon:20270127T134100
+SUMMARY:LOG: 5 km easy + calisthenics fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 5 km easy + calisthenics fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1e932aac-c048-587c-b2c8-9a1df01ef6c8@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270128T121500
+DTEND;TZID=Europe/Lisbon:20270128T125000
+SUMMARY:RUN 6 km workout - W9
+DESCRIPTION:Week 9/21 (Build). 2 km WU\, 15 min tempo (5:00-5:10/km)\, 1 k
+ m CD Paces are starting guesses\; adjust by effort.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 6 km workout - W9
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:683a828a-b09d-5241-a0e0-8cd80340e19e@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270128T125000
+DTEND;TZID=Europe/Lisbon:20270128T130500
+SUMMARY:LOG: 6 km workout fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 6 km workout fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1da37787-8d58-5824-8d49-a7f979870abe@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270129T121500
+DTEND;TZID=Europe/Lisbon:20270129T132600
+SUMMARY:RUN 5 km easy + calisthenics - W9
+DESCRIPTION:Week 9/21 (Build). Easy 5 km\, then legs-light calisthenics. R
+ est day tomorrow.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 5 km easy + calisthenics - W9
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0b3e0fd2-5ad4-5983-b286-b3301ae388a0@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270129T132600
+DTEND;TZID=Europe/Lisbon:20270129T134100
+SUMMARY:LOG: 5 km easy + calisthenics fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 5 km easy + calisthenics fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ffc5ac1c-faa3-52cb-b83d-adfd318d1a17@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270131T080000
+DTEND;TZID=Europe/Lisbon:20270131T101800
+SUMMARY:RUN 22 km LONG - W9
+DESCRIPTION:Week 9/21 (Build). Long run 22 km at easy pace (~6:00-6:30/km)
+ . Easy. Fuel target ~60 g carbs/hour.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 22 km LONG - W9
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1e1834f0-4c61-5e9f-8272-e5cd093a600a@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270131T101800
+DTEND;TZID=Europe/Lisbon:20270131T103300
+SUMMARY:LOG: 22 km LONG fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 22 km LONG fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdd46f2a-96bc-5447-9b84-24e38c5aab96@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270201T121500
+DTEND;TZID=Europe/Lisbon:20270201T131900
+SUMMARY:RUN 4 km easy + calisthenics - W10
+DESCRIPTION:Week 10/21 (Build). Easy recovery 4 km after the long run (~5:
+ 50-6:20/km)\, then calisthenics.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 4 km easy + calisthenics - W10
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:086b79be-3b74-59a1-9b6e-2ee850447896@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270201T131900
+DTEND;TZID=Europe/Lisbon:20270201T133400
+SUMMARY:LOG: 4 km easy + calisthenics fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 4 km easy + calisthenics fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b928da39-f0a9-5338-94c8-aab46d722151@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270202T121500
+DTEND;TZID=Europe/Lisbon:20270202T130800
+SUMMARY:RUN 9 km workout - W10
+DESCRIPTION:Week 10/21 (Build). 2 km WU\, 6 x 3 min @ 10K-15K effort / 2 m
+ in jog\, 2 km CD Paces are starting guesses\; adjust by effort.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 9 km workout - W10
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b4d78e49-21a5-5f32-9001-ed4803faf569@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270202T130800
+DTEND;TZID=Europe/Lisbon:20270202T132300
+SUMMARY:LOG: 9 km workout fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 9 km workout fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5c622c0d-b80e-565b-a884-4a7846f59adc@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270203T121500
+DTEND;TZID=Europe/Lisbon:20270203T132600
+SUMMARY:RUN 5 km easy + calisthenics - W10
+DESCRIPTION:Week 10/21 (Build). Easy 5 km (~5:50-6:20/km\, conversational)
+ \, then calisthenics.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 5 km easy + calisthenics - W10
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:af027c84-f92a-5902-84d7-935e8e22c2e5@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270203T132600
+DTEND;TZID=Europe/Lisbon:20270203T134100
+SUMMARY:LOG: 5 km easy + calisthenics fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 5 km easy + calisthenics fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b77896e4-92ec-5f37-bf2b-bd841de6a17a@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270204T121500
+DTEND;TZID=Europe/Lisbon:20270204T125600
+SUMMARY:RUN 7 km workout - W10
+DESCRIPTION:Week 10/21 (Build). 2 km WU\, 20 min tempo (5:00-5:10/km)\, 1 
+ km CD Paces are starting guesses\; adjust by effort.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 7 km workout - W10
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:88f286f5-eed5-5ca2-a721-4c30b32cc90a@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270204T125600
+DTEND;TZID=Europe/Lisbon:20270204T131100
+SUMMARY:LOG: 7 km workout fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 7 km workout fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c0f9564c-99ab-5d58-ad22-df06446316c9@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270205T121500
+DTEND;TZID=Europe/Lisbon:20270205T132600
+SUMMARY:RUN 5 km easy + calisthenics - W10
+DESCRIPTION:Week 10/21 (Build). Easy 5 km\, then legs-light calisthenics. 
+ Rest day tomorrow.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 5 km easy + calisthenics - W10
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fff3c3aa-a3a1-550f-8016-23fdab1fcf0b@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270205T132600
+DTEND;TZID=Europe/Lisbon:20270205T134100
+SUMMARY:LOG: 5 km easy + calisthenics fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 5 km easy + calisthenics fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a3c62183-c2fe-5448-aab9-e2498f115a67@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270207T053000
+DTEND;TZID=Europe/Lisbon:20270207T060000
+SUMMARY:Rehearsal breakfast (same as race day) - W10
+DESCRIPTION:Eat the exact race-day breakfast (~2-3 g carbs/kg\, low fiber/
+ fat). Note what and how it sat.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rehearsal breakfast (same as race day) - W10
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:811bf2e0-949c-5ac6-8eeb-1646ff5b1edf@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270206T200000
+DTEND;TZID=Europe/Lisbon:20270206T201500
+SUMMARY:Prep kit + fuel for tomorrow's rehearsal - W10
+DESCRIPTION:Lay out kit\, pack fuel and drink mix\, set the alarm\, check 
+ the weather.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prep kit + fuel for tomorrow's rehearsal - W10
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e7620204-6b54-5c20-ae85-28ff39a7d332@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270207T080000
+DTEND;TZID=Europe/Lisbon:20270207T103100
+SUMMARY:RUN 24 km LONG - DRESS REHEARSAL - W10
+DESCRIPTION:Week 10/21 (Build). Long run 24 km at easy pace (~6:00-6:30/km
+ ). Easy. Fuel target ~60 g carbs/hour. DRESS REHEARSAL: same wake-up time\
+ , same breakfast ~2.5 h before\, same shoes/kit/socks\, same fuel and timi
+ ng as race day. Nothing new. Start fueling in the first 30-40 min\, don't 
+ wait.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 24 km LONG - DRESS REHEARSAL - W10
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:462c1c0f-e41f-5d86-85d8-d6a5920bfb46@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270207T103100
+DTEND;TZID=Europe/Lisbon:20270207T104600
+SUMMARY:LOG: 24 km LONG fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 24 km LONG fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e16fede5-6264-5ae8-a8db-50c1a0bfa448@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270208T121500
+DTEND;TZID=Europe/Lisbon:20270208T132600
+SUMMARY:RUN 5 km easy + calisthenics - W11
+DESCRIPTION:Week 11/21 (Marathon-specific). Easy recovery 5 km after the l
+ ong run (~5:50-6:20/km)\, then calisthenics.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 5 km easy + calisthenics - W11
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:589c9c5d-0d5e-5090-958a-84ad5c8761b1@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270208T132600
+DTEND;TZID=Europe/Lisbon:20270208T134100
+SUMMARY:LOG: 5 km easy + calisthenics fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 5 km easy + calisthenics fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:27a5e051-2535-54b5-997a-596625b97648@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270209T121500
+DTEND;TZID=Europe/Lisbon:20270209T131400
+SUMMARY:RUN 10 km workout - W11
+DESCRIPTION:Week 11/21 (Marathon-specific). 2 km WU\, 20 min tempo (5:00-5
+ :10)\, 2 km CD Paces are starting guesses\; adjust by effort.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 10 km workout - W11
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5f1cbd09-c523-558b-8191-af84df40084a@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270209T131400
+DTEND;TZID=Europe/Lisbon:20270209T132900
+SUMMARY:LOG: 10 km workout fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 10 km workout fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1a23d409-4186-580e-9ba2-e812bf740135@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270210T121500
+DTEND;TZID=Europe/Lisbon:20270210T132600
+SUMMARY:RUN 5 km easy + calisthenics - W11
+DESCRIPTION:Week 11/21 (Marathon-specific). Easy 5 km (~5:50-6:20/km\, con
+ versational)\, then calisthenics.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 5 km easy + calisthenics - W11
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1ac2e9b5-43bd-56e2-b351-279f38031fa9@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270210T132600
+DTEND;TZID=Europe/Lisbon:20270210T134100
+SUMMARY:LOG: 5 km easy + calisthenics fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 5 km easy + calisthenics fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c0d0258a-68c2-5044-b0b9-2274518dce12@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270211T121500
+DTEND;TZID=Europe/Lisbon:20270211T125600
+SUMMARY:RUN 7 km workout - W11
+DESCRIPTION:Week 11/21 (Marathon-specific). 2 km WU\, 2 x 10 min @ maratho
+ n pace (5:15-5:25) / 3 min jog\, 1 km CD Paces are starting guesses\; adju
+ st by effort.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 7 km workout - W11
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f5e2d453-703f-5c83-a12e-2f9d12e260c8@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270211T125600
+DTEND;TZID=Europe/Lisbon:20270211T131100
+SUMMARY:LOG: 7 km workout fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 7 km workout fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8908f8dd-78f5-56fc-8d87-179c3a5c802e@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270212T121500
+DTEND;TZID=Europe/Lisbon:20270212T132600
+SUMMARY:RUN 5 km easy + calisthenics - W11
+DESCRIPTION:Week 11/21 (Marathon-specific). Easy 5 km\, then legs-light ca
+ listhenics. Rest day tomorrow.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 5 km easy + calisthenics - W11
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bb642e10-a85c-57ef-8418-a1b74c606229@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270212T132600
+DTEND;TZID=Europe/Lisbon:20270212T134100
+SUMMARY:LOG: 5 km easy + calisthenics fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 5 km easy + calisthenics fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9d7a2d73-e55b-5985-b933-bacacb265b67@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270214T080000
+DTEND;TZID=Europe/Lisbon:20270214T104300
+SUMMARY:RUN 26 km LONG - W11
+DESCRIPTION:Week 11/21 (Marathon-specific). Long run 26 km at easy pace (~
+ 6:00-6:30/km). Easy. Fuel target ~60 g carbs/hour.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 26 km LONG - W11
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:23665ddd-e6fa-5f1a-ac7d-3215d48ec3fe@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270214T104300
+DTEND;TZID=Europe/Lisbon:20270214T105800
+SUMMARY:LOG: 26 km LONG fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 26 km LONG fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eea6fbd2-2406-539d-bf84-66bf09b65e6c@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270215T121500
+DTEND;TZID=Europe/Lisbon:20270215T131900
+SUMMARY:RUN 4 km easy + calisthenics - W12
+DESCRIPTION:Week 12/21 (Marathon-specific). Easy recovery 4 km after the l
+ ong run (~5:50-6:20/km)\, then calisthenics.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 4 km easy + calisthenics - W12
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:122b6b1b-f7a4-5c38-9fcd-6213d14b3054@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270215T131900
+DTEND;TZID=Europe/Lisbon:20270215T133400
+SUMMARY:LOG: 4 km easy + calisthenics fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 4 km easy + calisthenics fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3a0f9846-ddbf-5200-9686-a7d18b87c11c@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270216T121500
+DTEND;TZID=Europe/Lisbon:20270216T130200
+SUMMARY:RUN 8 km workout - W12
+DESCRIPTION:Week 12/21 (Marathon-specific). Cutback: 2 km WU\, 15 min temp
+ o\, 2 km CD Paces are starting guesses\; adjust by effort.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 8 km workout - W12
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20bb8ba3-c5b1-58bd-813f-d50ce46d86d7@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270216T130200
+DTEND;TZID=Europe/Lisbon:20270216T131700
+SUMMARY:LOG: 8 km workout fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 8 km workout fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0400b04c-d19f-5e0a-985f-698cdf2346db@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270217T121500
+DTEND;TZID=Europe/Lisbon:20270217T131900
+SUMMARY:RUN 4 km easy + calisthenics - W12
+DESCRIPTION:Week 12/21 (Marathon-specific). Easy 4 km (~5:50-6:20/km\, con
+ versational)\, then calisthenics.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 4 km easy + calisthenics - W12
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9b58bbfe-b428-57a0-aa14-dae2457fbd70@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270217T131900
+DTEND;TZID=Europe/Lisbon:20270217T133400
+SUMMARY:LOG: 4 km easy + calisthenics fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 4 km easy + calisthenics fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bdd78e63-4d69-5120-91d3-9890e468d281@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270218T121500
+DTEND;TZID=Europe/Lisbon:20270218T124400
+SUMMARY:RUN 5 km workout - W12
+DESCRIPTION:Week 12/21 (Marathon-specific). Cutback: 2 km WU\, 10 min @ ma
+ rathon pace\, 1 km CD Paces are starting guesses\; adjust by effort.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 5 km workout - W12
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e8e223ca-248d-5519-aa11-b442e1d5d0da@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270218T124400
+DTEND;TZID=Europe/Lisbon:20270218T125900
+SUMMARY:LOG: 5 km workout fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 5 km workout fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5272ca12-5410-5bc8-9a09-1991761e41ed@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270219T121500
+DTEND;TZID=Europe/Lisbon:20270219T131900
+SUMMARY:RUN 4 km easy + calisthenics - W12
+DESCRIPTION:Week 12/21 (Marathon-specific). Easy 4 km\, then legs-light ca
+ listhenics. Rest day tomorrow.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 4 km easy + calisthenics - W12
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6181d038-3c0b-582b-b8ab-99e20e6a13fb@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270219T131900
+DTEND;TZID=Europe/Lisbon:20270219T133400
+SUMMARY:LOG: 4 km easy + calisthenics fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 4 km easy + calisthenics fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1ba8286d-fd89-549d-a8cb-be31faf19705@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270221T053000
+DTEND;TZID=Europe/Lisbon:20270221T060000
+SUMMARY:Rehearsal breakfast (same as race day) - W12
+DESCRIPTION:Eat the exact race-day breakfast (~2-3 g carbs/kg\, low fiber/
+ fat). Note what and how it sat.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rehearsal breakfast (same as race day) - W12
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6e361e38-8e12-5cd5-9bff-fa3b898083bf@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270220T200000
+DTEND;TZID=Europe/Lisbon:20270220T201500
+SUMMARY:Prep kit + fuel for tomorrow's rehearsal - W12
+DESCRIPTION:Lay out kit\, pack fuel and drink mix\, set the alarm\, check 
+ the weather.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prep kit + fuel for tomorrow's rehearsal - W12
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c41a67cd-f36b-56b5-8e45-18baca4c7afb@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270221T080000
+DTEND;TZID=Europe/Lisbon:20270221T100600
+SUMMARY:RUN 20 km LONG - DRESS REHEARSAL - W12
+DESCRIPTION:Week 12/21 (Marathon-specific). Long run 20 km at easy pace (~
+ 6:00-6:30/km). Cutback week. Easy. Fuel target ~60 g carbs/hour. DRESS REH
+ EARSAL: same wake-up time\, same breakfast ~2.5 h before\, same shoes/kit/
+ socks\, same fuel and timing as race day. Nothing new. Start fueling in th
+ e first 30-40 min\, don't wait.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 20 km LONG - DRESS REHEARSAL - W12
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ed7039d0-3977-59bb-8745-662a643bef93@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270221T100600
+DTEND;TZID=Europe/Lisbon:20270221T102100
+SUMMARY:LOG: 20 km LONG fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 20 km LONG fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bc5ef70c-1d0e-55c5-9628-de6583b2197f@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270222T121500
+DTEND;TZID=Europe/Lisbon:20270222T132600
+SUMMARY:RUN 5 km easy + calisthenics - W13
+DESCRIPTION:Week 13/21 (Marathon-specific). Easy recovery 5 km after the l
+ ong run (~5:50-6:20/km)\, then calisthenics.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 5 km easy + calisthenics - W13
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:716c9e2d-7bec-5d56-b707-6339e5c1fbad@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270222T132600
+DTEND;TZID=Europe/Lisbon:20270222T134100
+SUMMARY:LOG: 5 km easy + calisthenics fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 5 km easy + calisthenics fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a3727f4f-2cd5-532c-b758-593e061f4677@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270223T121500
+DTEND;TZID=Europe/Lisbon:20270223T131400
+SUMMARY:RUN 10 km workout - W13
+DESCRIPTION:Week 13/21 (Marathon-specific). 2 km WU\, 25 min tempo\, 2 km 
+ CD Paces are starting guesses\; adjust by effort.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 10 km workout - W13
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:df3a718e-8245-58c9-b2bd-7323aa0db750@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270223T131400
+DTEND;TZID=Europe/Lisbon:20270223T132900
+SUMMARY:LOG: 10 km workout fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 10 km workout fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a9b79836-af7a-5681-868b-9b2386a24b2e@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270224T121500
+DTEND;TZID=Europe/Lisbon:20270224T133200
+SUMMARY:RUN 6 km easy + calisthenics - W13
+DESCRIPTION:Week 13/21 (Marathon-specific). Easy 6 km (~5:50-6:20/km\, con
+ versational)\, then calisthenics.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 6 km easy + calisthenics - W13
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1f75ae85-1a26-5670-a7b1-70c1ec148433@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270224T133200
+DTEND;TZID=Europe/Lisbon:20270224T134700
+SUMMARY:LOG: 6 km easy + calisthenics fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 6 km easy + calisthenics fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eb2713f3-a673-53bd-9c34-783e3f830389@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270225T121500
+DTEND;TZID=Europe/Lisbon:20270225T130200
+SUMMARY:RUN 8 km workout - W13
+DESCRIPTION:Week 13/21 (Marathon-specific). 2 km WU\, 4 km @ marathon pace
+ \, 2 km CD Paces are starting guesses\; adjust by effort.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 8 km workout - W13
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:77bde677-090d-56c0-841f-d9f34d2e22cf@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270225T130200
+DTEND;TZID=Europe/Lisbon:20270225T131700
+SUMMARY:LOG: 8 km workout fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 8 km workout fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:56418398-2091-5d5f-b956-b1501acff85d@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270226T121500
+DTEND;TZID=Europe/Lisbon:20270226T132600
+SUMMARY:RUN 5 km easy + calisthenics - W13
+DESCRIPTION:Week 13/21 (Marathon-specific). Easy 5 km\, then legs-light ca
+ listhenics. Rest day tomorrow.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 5 km easy + calisthenics - W13
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:93a36fd8-3578-55b5-a97d-c086c5888529@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270226T132600
+DTEND;TZID=Europe/Lisbon:20270226T134100
+SUMMARY:LOG: 5 km easy + calisthenics fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 5 km easy + calisthenics fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4c57a375-3cbc-5c7c-bf03-6729f09d70f8@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270228T053000
+DTEND;TZID=Europe/Lisbon:20270228T060000
+SUMMARY:Rehearsal breakfast (same as race day) - W13
+DESCRIPTION:Eat the exact race-day breakfast (~2-3 g carbs/kg\, low fiber/
+ fat). Note what and how it sat.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rehearsal breakfast (same as race day) - W13
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1a002e4e-2831-57ac-ab24-73f13538dbbe@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270227T200000
+DTEND;TZID=Europe/Lisbon:20270227T201500
+SUMMARY:Prep kit + fuel for tomorrow's rehearsal - W13
+DESCRIPTION:Lay out kit\, pack fuel and drink mix\, set the alarm\, check 
+ the weather.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prep kit + fuel for tomorrow's rehearsal - W13
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4ffc27e9-9a93-56a7-ae4f-0ba10ce579bc@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270228T080000
+DTEND;TZID=Europe/Lisbon:20270228T105000
+SUMMARY:RUN 27 km LONG - DRESS REHEARSAL - W13
+DESCRIPTION:Week 13/21 (Marathon-specific). Long run 27 km at easy pace (~
+ 6:00-6:30/km). Last 5 km at marathon pace. Fuel target 60-75 g carbs/hour 
+ (the race plan). DRESS REHEARSAL: same wake-up time\, same breakfast ~2.5 
+ h before\, same shoes/kit/socks\, same fuel and timing as race day. Nothin
+ g new. Start fueling in the first 30-40 min\, don't wait.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 27 km LONG - DRESS REHEARSAL - W13
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:48c63931-486a-51f5-9504-d4a5c35aa7d0@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270228T105000
+DTEND;TZID=Europe/Lisbon:20270228T110500
+SUMMARY:LOG: 27 km LONG fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 27 km LONG fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bdc41db6-90e1-5212-8cd7-130bda8abd6e@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270301T121500
+DTEND;TZID=Europe/Lisbon:20270301T132600
+SUMMARY:RUN 5 km easy + calisthenics - W14
+DESCRIPTION:Week 14/21 (Marathon-specific). Easy recovery 5 km after the l
+ ong run (~5:50-6:20/km)\, then calisthenics.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 5 km easy + calisthenics - W14
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:581b63ea-8df7-5673-b908-3661cedbcc81@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270301T132600
+DTEND;TZID=Europe/Lisbon:20270301T134100
+SUMMARY:LOG: 5 km easy + calisthenics fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 5 km easy + calisthenics fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4f6769c9-e5ed-5878-92a2-23720d9ba139@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270302T121500
+DTEND;TZID=Europe/Lisbon:20270302T131400
+SUMMARY:RUN 10 km workout - W14
+DESCRIPTION:Week 14/21 (Marathon-specific). 2 km WU\, 2 x 15 min tempo / 3
+  min jog\, 2 km CD Paces are starting guesses\; adjust by effort.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 10 km workout - W14
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:01dc11df-1e93-56e9-847e-e735f2d0034b@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270302T131400
+DTEND;TZID=Europe/Lisbon:20270302T132900
+SUMMARY:LOG: 10 km workout fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 10 km workout fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:90987d6e-6994-56ae-b41e-c4ef3b46e3aa@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270303T121500
+DTEND;TZID=Europe/Lisbon:20270303T133200
+SUMMARY:RUN 6 km easy + calisthenics - W14
+DESCRIPTION:Week 14/21 (Marathon-specific). Easy 6 km (~5:50-6:20/km\, con
+ versational)\, then calisthenics.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 6 km easy + calisthenics - W14
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8ac26afd-dd14-5c65-9e46-0c60c15baf23@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270303T133200
+DTEND;TZID=Europe/Lisbon:20270303T134700
+SUMMARY:LOG: 6 km easy + calisthenics fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 6 km easy + calisthenics fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5d9a70cb-21ed-517f-97eb-1f3ea355b7c8@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270304T121500
+DTEND;TZID=Europe/Lisbon:20270304T130800
+SUMMARY:RUN 9 km workout - W14
+DESCRIPTION:Week 14/21 (Marathon-specific). 2 km WU\, 2 x 2.5 km @ maratho
+ n pace / 2 min jog\, 2 km CD Paces are starting guesses\; adjust by effort
+ .
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 9 km workout - W14
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:163b37d1-a769-54dd-ba10-4f98bc1072e8@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270304T130800
+DTEND;TZID=Europe/Lisbon:20270304T132300
+SUMMARY:LOG: 9 km workout fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 9 km workout fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1b9f55b3-53a9-509d-83ce-228e1799e14b@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270305T121500
+DTEND;TZID=Europe/Lisbon:20270305T132600
+SUMMARY:RUN 5 km easy + calisthenics - W14
+DESCRIPTION:Week 14/21 (Marathon-specific). Easy 5 km\, then legs-light ca
+ listhenics. Rest day tomorrow.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 5 km easy + calisthenics - W14
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:70eca71d-9561-5a85-ae07-1926a5a8d246@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270305T132600
+DTEND;TZID=Europe/Lisbon:20270305T134100
+SUMMARY:LOG: 5 km easy + calisthenics fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 5 km easy + calisthenics fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9f598963-f2fc-5d01-8556-74c705ad37e2@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270307T053000
+DTEND;TZID=Europe/Lisbon:20270307T060000
+SUMMARY:Rehearsal breakfast (same as race day) - W14
+DESCRIPTION:Eat the exact race-day breakfast (~2-3 g carbs/kg\, low fiber/
+ fat). Note what and how it sat.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rehearsal breakfast (same as race day) - W14
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5f88932d-1f64-5e8b-955f-764393158d99@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270306T200000
+DTEND;TZID=Europe/Lisbon:20270306T201500
+SUMMARY:Prep kit + fuel for tomorrow's rehearsal - W14
+DESCRIPTION:Lay out kit\, pack fuel and drink mix\, set the alarm\, check 
+ the weather.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prep kit + fuel for tomorrow's rehearsal - W14
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:923a8728-826f-5dd9-9a54-972d3c722526@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270307T080000
+DTEND;TZID=Europe/Lisbon:20270307T105600
+SUMMARY:RUN 28 km LONG - DRESS REHEARSAL - W14
+DESCRIPTION:Week 14/21 (Marathon-specific). Long run 28 km at easy pace (~
+ 6:00-6:30/km). Easy. Fuel target 60-75 g carbs/hour (the race plan). DRESS
+  REHEARSAL: same wake-up time\, same breakfast ~2.5 h before\, same shoes/
+ kit/socks\, same fuel and timing as race day. Nothing new. Start fueling i
+ n the first 30-40 min\, don't wait.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 28 km LONG - DRESS REHEARSAL - W14
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:60aee21e-8bd7-5745-a040-4789f09ba166@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270307T105600
+DTEND;TZID=Europe/Lisbon:20270307T111100
+SUMMARY:LOG: 28 km LONG fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 28 km LONG fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:32fcdf50-42b9-5207-ba17-197f6811a2fb@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270308T121500
+DTEND;TZID=Europe/Lisbon:20270308T132600
+SUMMARY:RUN 5 km easy + calisthenics - W15
+DESCRIPTION:Week 15/21 (Marathon-specific). Easy recovery 5 km after the l
+ ong run (~5:50-6:20/km)\, then calisthenics.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 5 km easy + calisthenics - W15
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5057ae9d-dc8d-5b12-b7b2-3fe6460433b4@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270308T132600
+DTEND;TZID=Europe/Lisbon:20270308T134100
+SUMMARY:LOG: 5 km easy + calisthenics fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 5 km easy + calisthenics fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d29bbd45-e47c-5e21-a233-c0671b02b1b3@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270309T121500
+DTEND;TZID=Europe/Lisbon:20270309T131900
+SUMMARY:RUN 11 km workout - W15
+DESCRIPTION:Week 15/21 (Marathon-specific). 2 km WU\, 30 min tempo\, 2 km 
+ CD Paces are starting guesses\; adjust by effort.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 11 km workout - W15
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1c498524-21be-5651-9137-7f391147815c@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270309T131900
+DTEND;TZID=Europe/Lisbon:20270309T133400
+SUMMARY:LOG: 11 km workout fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 11 km workout fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7b6a2d46-9f64-50a0-8907-45af7aa3ff61@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270310T121500
+DTEND;TZID=Europe/Lisbon:20270310T133200
+SUMMARY:RUN 6 km easy + calisthenics - W15
+DESCRIPTION:Week 15/21 (Marathon-specific). Easy 6 km (~5:50-6:20/km\, con
+ versational)\, then calisthenics.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 6 km easy + calisthenics - W15
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:991da183-b5b4-5a21-87f1-8889a82d17be@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270310T133200
+DTEND;TZID=Europe/Lisbon:20270310T134700
+SUMMARY:LOG: 6 km easy + calisthenics fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 6 km easy + calisthenics fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:85ea5f35-3a22-59b4-a4e6-4fc0a2fa2888@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270311T121500
+DTEND;TZID=Europe/Lisbon:20270311T130800
+SUMMARY:RUN 9 km workout - W15
+DESCRIPTION:Week 15/21 (Marathon-specific). 2 km WU\, 5 km @ marathon pace
+ \, 2 km CD Paces are starting guesses\; adjust by effort.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 9 km workout - W15
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:718c5276-22a3-5125-bb6b-7f1b5aaf78cc@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270311T130800
+DTEND;TZID=Europe/Lisbon:20270311T132300
+SUMMARY:LOG: 9 km workout fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 9 km workout fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5a5d0dc9-cd45-57b5-9fae-42aaf90098d5@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270312T121500
+DTEND;TZID=Europe/Lisbon:20270312T132600
+SUMMARY:RUN 5 km easy + calisthenics - W15
+DESCRIPTION:Week 15/21 (Marathon-specific). Easy 5 km\, then legs-light ca
+ listhenics. Rest day tomorrow.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 5 km easy + calisthenics - W15
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5ff74c86-0ffc-5326-8e40-7342a6552a01@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270312T132600
+DTEND;TZID=Europe/Lisbon:20270312T134100
+SUMMARY:LOG: 5 km easy + calisthenics fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 5 km easy + calisthenics fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:839de7a5-8975-5a96-8102-d3c2493ba1f2@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270314T053000
+DTEND;TZID=Europe/Lisbon:20270314T060000
+SUMMARY:Rehearsal breakfast (same as race day) - W15
+DESCRIPTION:Eat the exact race-day breakfast (~2-3 g carbs/kg\, low fiber/
+ fat). Note what and how it sat.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rehearsal breakfast (same as race day) - W15
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:080a1345-3742-5f15-9ecd-50cb516b6952@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270313T200000
+DTEND;TZID=Europe/Lisbon:20270313T201500
+SUMMARY:Prep kit + fuel for tomorrow's rehearsal - W15
+DESCRIPTION:Lay out kit\, pack fuel and drink mix\, set the alarm\, check 
+ the weather.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prep kit + fuel for tomorrow's rehearsal - W15
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1f40fbba-9bb3-5ba8-b756-c965c3ebdbf2@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270314T080000
+DTEND;TZID=Europe/Lisbon:20270314T110900
+SUMMARY:RUN 30 km LONG - DRESS REHEARSAL - W15
+DESCRIPTION:Week 15/21 (Marathon-specific). Long run 30 km at easy pace (~
+ 6:00-6:30/km). Last 8 km at marathon pace. Fuel target 60-75 g carbs/hour 
+ (the race plan). DRESS REHEARSAL: same wake-up time\, same breakfast ~2.5 
+ h before\, same shoes/kit/socks\, same fuel and timing as race day. Nothin
+ g new. Start fueling in the first 30-40 min\, don't wait.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 30 km LONG - DRESS REHEARSAL - W15
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ab19dd8b-ce87-5a17-a42c-987d83bd9f2d@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270314T110900
+DTEND;TZID=Europe/Lisbon:20270314T112400
+SUMMARY:LOG: 30 km LONG fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 30 km LONG fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:876126b1-ce93-5d44-a428-880f6f7b005d@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270315T121500
+DTEND;TZID=Europe/Lisbon:20270315T132600
+SUMMARY:RUN 5 km easy + calisthenics - W16
+DESCRIPTION:Week 16/21 (Marathon-specific). Easy recovery 5 km after the l
+ ong run (~5:50-6:20/km)\, then calisthenics.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 5 km easy + calisthenics - W16
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ee58f5b9-c61d-561d-8beb-84f67ec77172@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270315T132600
+DTEND;TZID=Europe/Lisbon:20270315T134100
+SUMMARY:LOG: 5 km easy + calisthenics fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 5 km easy + calisthenics fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1fe0052-cc9c-5866-85be-b15160ee1380@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270316T121500
+DTEND;TZID=Europe/Lisbon:20270316T130800
+SUMMARY:RUN 9 km workout - W16
+DESCRIPTION:Week 16/21 (Marathon-specific). Cutback: 2 km WU\, 20 min temp
+ o\, 2 km CD Paces are starting guesses\; adjust by effort.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 9 km workout - W16
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1cf7778c-8acf-5b62-8342-fbcaaa8f79c9@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270316T130800
+DTEND;TZID=Europe/Lisbon:20270316T132300
+SUMMARY:LOG: 9 km workout fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 9 km workout fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0b353d85-c443-58b7-b3eb-af8cb2f3480a@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270317T121500
+DTEND;TZID=Europe/Lisbon:20270317T131900
+SUMMARY:RUN 4 km easy + calisthenics - W16
+DESCRIPTION:Week 16/21 (Marathon-specific). Easy 4 km (~5:50-6:20/km\, con
+ versational)\, then calisthenics.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 4 km easy + calisthenics - W16
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ba595527-b01b-5757-a4e5-b7f38e7307d0@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270317T131900
+DTEND;TZID=Europe/Lisbon:20270317T133400
+SUMMARY:LOG: 4 km easy + calisthenics fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 4 km easy + calisthenics fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1392ce25-29ea-585d-b3bd-7a765202a9a1@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270318T121500
+DTEND;TZID=Europe/Lisbon:20270318T125000
+SUMMARY:RUN 6 km workout - W16
+DESCRIPTION:Week 16/21 (Marathon-specific). Cutback: 2 km WU\, 3 km @ mara
+ thon pace\, 1 km CD Paces are starting guesses\; adjust by effort.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 6 km workout - W16
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:81a64991-d988-5cba-8c03-feda29494131@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270318T125000
+DTEND;TZID=Europe/Lisbon:20270318T130500
+SUMMARY:LOG: 6 km workout fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 6 km workout fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b0331799-1f6e-5060-b11e-ebd448a6813f@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270319T121500
+DTEND;TZID=Europe/Lisbon:20270319T131900
+SUMMARY:RUN 4 km easy + calisthenics - W16
+DESCRIPTION:Week 16/21 (Marathon-specific). Easy 4 km\, then legs-light ca
+ listhenics. Rest day tomorrow.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 4 km easy + calisthenics - W16
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a84e3fae-ebd4-5f2b-a6ce-99a3e96ce390@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270319T131900
+DTEND;TZID=Europe/Lisbon:20270319T133400
+SUMMARY:LOG: 4 km easy + calisthenics fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 4 km easy + calisthenics fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:71bb62ab-e1c7-5c09-a52e-b0215d667306@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270321T053000
+DTEND;TZID=Europe/Lisbon:20270321T060000
+SUMMARY:Rehearsal breakfast (same as race day) - W16
+DESCRIPTION:Eat the exact race-day breakfast (~2-3 g carbs/kg\, low fiber/
+ fat). Note what and how it sat.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rehearsal breakfast (same as race day) - W16
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:653cdc4d-ca7b-562d-a3a8-348f794e2914@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270320T200000
+DTEND;TZID=Europe/Lisbon:20270320T201500
+SUMMARY:Prep kit + fuel for tomorrow's rehearsal - W16
+DESCRIPTION:Lay out kit\, pack fuel and drink mix\, set the alarm\, check 
+ the weather.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prep kit + fuel for tomorrow's rehearsal - W16
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f0831f0a-79e3-5dd5-9147-060ac6f6c9b3@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270321T080000
+DTEND;TZID=Europe/Lisbon:20270321T101800
+SUMMARY:RUN 22 km LONG - DRESS REHEARSAL - W16
+DESCRIPTION:Week 16/21 (Marathon-specific). Long run 22 km at easy pace (~
+ 6:00-6:30/km). Cutback. Easy. Optional half-marathon tune-up race instead.
+  Fuel target 60-75 g carbs/hour (the race plan). DRESS REHEARSAL: same wak
+ e-up time\, same breakfast ~2.5 h before\, same shoes/kit/socks\, same fue
+ l and timing as race day. Nothing new. Start fueling in the first 30-40 mi
+ n\, don't wait.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 22 km LONG - DRESS REHEARSAL - W16
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ba9869f8-2a45-5bd5-b6ba-404cc88dcf66@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270321T101800
+DTEND;TZID=Europe/Lisbon:20270321T103300
+SUMMARY:LOG: 22 km LONG fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 22 km LONG fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bf386fd3-b5c7-560f-869f-eeb21d6c9691@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270322T121500
+DTEND;TZID=Europe/Lisbon:20270322T132600
+SUMMARY:RUN 5 km easy + calisthenics - W17
+DESCRIPTION:Week 17/21 (Marathon-specific). Easy recovery 5 km after the l
+ ong run (~5:50-6:20/km)\, then calisthenics.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 5 km easy + calisthenics - W17
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eae3f976-4044-5211-8fd4-2ea7e41309db@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270322T132600
+DTEND;TZID=Europe/Lisbon:20270322T134100
+SUMMARY:LOG: 5 km easy + calisthenics fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 5 km easy + calisthenics fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5f17cac8-f579-5dc7-91c0-e790c9743442@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270323T121500
+DTEND;TZID=Europe/Lisbon:20270323T131900
+SUMMARY:RUN 11 km workout - W17
+DESCRIPTION:Week 17/21 (Marathon-specific). 2 km WU\, 3 x 10 min tempo / 2
+  min jog\, 2 km CD Paces are starting guesses\; adjust by effort.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 11 km workout - W17
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6e386986-1b13-534e-882a-21f28753c3c7@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270323T131900
+DTEND;TZID=Europe/Lisbon:20270323T133400
+SUMMARY:LOG: 11 km workout fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 11 km workout fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d99b5949-ad43-5a74-9324-7eac4f2b6d84@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270324T121500
+DTEND;TZID=Europe/Lisbon:20270324T133200
+SUMMARY:RUN 6 km easy + calisthenics - W17
+DESCRIPTION:Week 17/21 (Marathon-specific). Easy 6 km (~5:50-6:20/km\, con
+ versational)\, then calisthenics.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 6 km easy + calisthenics - W17
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:609f7072-de6d-5730-a489-f44e64b9616d@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270324T133200
+DTEND;TZID=Europe/Lisbon:20270324T134700
+SUMMARY:LOG: 6 km easy + calisthenics fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 6 km easy + calisthenics fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b79c61eb-a705-5446-8333-fdea71fcf090@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270325T121500
+DTEND;TZID=Europe/Lisbon:20270325T130200
+SUMMARY:RUN 8 km workout - W17
+DESCRIPTION:Week 17/21 (Marathon-specific). 2 km WU\, 4 km @ marathon pace
+ \, 2 km CD Paces are starting guesses\; adjust by effort.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 8 km workout - W17
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cc4b6cd8-2988-51ee-8898-12c7b66a2181@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270325T130200
+DTEND;TZID=Europe/Lisbon:20270325T131700
+SUMMARY:LOG: 8 km workout fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 8 km workout fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:639c74ac-ee14-568d-bbd3-293daf230e64@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270326T121500
+DTEND;TZID=Europe/Lisbon:20270326T132600
+SUMMARY:RUN 5 km easy + calisthenics - W17
+DESCRIPTION:Week 17/21 (Marathon-specific). Easy 5 km\, then legs-light ca
+ listhenics. Rest day tomorrow.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 5 km easy + calisthenics - W17
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3a8a9bf3-1cca-51b3-ac40-e1e600908abb@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270326T132600
+DTEND;TZID=Europe/Lisbon:20270326T134100
+SUMMARY:LOG: 5 km easy + calisthenics fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 5 km easy + calisthenics fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:66c4ea37-2b9b-522a-9f69-e91b2bb04e12@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270328T053000
+DTEND;TZID=Europe/Lisbon:20270328T060000
+SUMMARY:Rehearsal breakfast (same as race day) - W17
+DESCRIPTION:Eat the exact race-day breakfast (~2-3 g carbs/kg\, low fiber/
+ fat). Note what and how it sat.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rehearsal breakfast (same as race day) - W17
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e0aa7d43-a6d2-56ac-990a-db8b7c14b8c4@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270327T200000
+DTEND;TZID=Europe/Lisbon:20270327T201500
+SUMMARY:Prep kit + fuel for tomorrow's rehearsal - W17
+DESCRIPTION:Lay out kit\, pack fuel and drink mix\, set the alarm\, check 
+ the weather.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prep kit + fuel for tomorrow's rehearsal - W17
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e1ac879e-dac3-5929-8d30-12a2aadfa017@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270328T080000
+DTEND;TZID=Europe/Lisbon:20270328T110900
+SUMMARY:RUN 30 km LONG - DRESS REHEARSAL - W17
+DESCRIPTION:Week 17/21 (Marathon-specific). Long run 30 km at easy pace (~
+ 6:00-6:30/km). Last 10 km at marathon pace. Biggest rehearsal. Fuel target
+  60-75 g carbs/hour (the race plan). DRESS REHEARSAL: same wake-up time\, 
+ same breakfast ~2.5 h before\, same shoes/kit/socks\, same fuel and timing
+  as race day. Nothing new. Start fueling in the first 30-40 min\, don't wa
+ it.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 30 km LONG - DRESS REHEARSAL - W17
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:07b175f0-0189-5de0-8b63-0c52e4813306@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270328T110900
+DTEND;TZID=Europe/Lisbon:20270328T112400
+SUMMARY:LOG: 30 km LONG fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 30 km LONG fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:82199f32-0826-5533-9335-52bab6d11859@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270329T121500
+DTEND;TZID=Europe/Lisbon:20270329T132600
+SUMMARY:RUN 5 km easy + calisthenics - W18
+DESCRIPTION:Week 18/21 (Marathon-specific). Easy recovery 5 km after the l
+ ong run (~5:50-6:20/km)\, then calisthenics.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 5 km easy + calisthenics - W18
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:01825b9d-c88b-5b2e-bba5-66e45eba9050@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270329T132600
+DTEND;TZID=Europe/Lisbon:20270329T134100
+SUMMARY:LOG: 5 km easy + calisthenics fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 5 km easy + calisthenics fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9210abf0-0699-53a7-8447-c241e6c1b88d@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270330T121500
+DTEND;TZID=Europe/Lisbon:20270330T131400
+SUMMARY:RUN 10 km workout - W18
+DESCRIPTION:Week 18/21 (Marathon-specific). 2 km WU\, 6 km @ marathon pace
+ \, 2 km CD Paces are starting guesses\; adjust by effort.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 10 km workout - W18
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f87bdc3a-d476-50b6-913f-e8f443e4377f@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270330T131400
+DTEND;TZID=Europe/Lisbon:20270330T132900
+SUMMARY:LOG: 10 km workout fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 10 km workout fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e5ae1482-75ed-53ab-9d50-9369298132cc@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270331T121500
+DTEND;TZID=Europe/Lisbon:20270331T133200
+SUMMARY:RUN 6 km easy + calisthenics - W18
+DESCRIPTION:Week 18/21 (Marathon-specific). Easy 6 km (~5:50-6:20/km\, con
+ versational)\, then calisthenics.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 6 km easy + calisthenics - W18
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:af9054d2-06ed-545e-80ea-3ff8d6761a1a@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270331T133200
+DTEND;TZID=Europe/Lisbon:20270331T134700
+SUMMARY:LOG: 6 km easy + calisthenics fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 6 km easy + calisthenics fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dc8d91a5-ff21-5651-9d75-718b240a6d0a@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270401T121500
+DTEND;TZID=Europe/Lisbon:20270401T125600
+SUMMARY:RUN 7 km workout - W18
+DESCRIPTION:Week 18/21 (Marathon-specific). 2 km WU\, 15 min steady (5:30-
+ 5:40/km)\, 2 km CD Paces are starting guesses\; adjust by effort.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 7 km workout - W18
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d5e31b56-3798-522e-921f-9fe2da6c23a2@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270401T125600
+DTEND;TZID=Europe/Lisbon:20270401T131100
+SUMMARY:LOG: 7 km workout fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 7 km workout fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8ebafc23-64f0-5eca-a0ab-28abdc771b11@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270402T121500
+DTEND;TZID=Europe/Lisbon:20270402T132600
+SUMMARY:RUN 5 km easy + calisthenics - W18
+DESCRIPTION:Week 18/21 (Marathon-specific). Easy 5 km\, then legs-light ca
+ listhenics. Rest day tomorrow.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 5 km easy + calisthenics - W18
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bd13caee-8f3f-5848-a309-db211dfc65e8@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270402T132600
+DTEND;TZID=Europe/Lisbon:20270402T134100
+SUMMARY:LOG: 5 km easy + calisthenics fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 5 km easy + calisthenics fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4c1329cc-e5fd-56b6-8f09-687152782b04@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270404T053000
+DTEND;TZID=Europe/Lisbon:20270404T060000
+SUMMARY:Rehearsal breakfast (same as race day) - W18
+DESCRIPTION:Eat the exact race-day breakfast (~2-3 g carbs/kg\, low fiber/
+ fat). Note what and how it sat.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rehearsal breakfast (same as race day) - W18
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c621e64f-9252-5beb-8978-0fea5e7db348@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270403T200000
+DTEND;TZID=Europe/Lisbon:20270403T201500
+SUMMARY:Prep kit + fuel for tomorrow's rehearsal - W18
+DESCRIPTION:Lay out kit\, pack fuel and drink mix\, set the alarm\, check 
+ the weather.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prep kit + fuel for tomorrow's rehearsal - W18
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0b37c730-52ee-5506-834a-fd2ff8e9399b@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270404T080000
+DTEND;TZID=Europe/Lisbon:20270404T112100
+SUMMARY:RUN 32 km LONG - DRESS REHEARSAL - W18
+DESCRIPTION:Week 18/21 (Marathon-specific). Long run 32 km at easy pace (~
+ 6:00-6:30/km). PEAK long run. Easy pace\, full race-day fueling. Fuel targ
+ et 60-75 g carbs/hour (the race plan). DRESS REHEARSAL: same wake-up time\
+ , same breakfast ~2.5 h before\, same shoes/kit/socks\, same fuel and timi
+ ng as race day. Nothing new. Start fueling in the first 30-40 min\, don't 
+ wait.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 32 km LONG - DRESS REHEARSAL - W18
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c58dec12-a735-5d6f-b224-6a587c7a2d24@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270404T112100
+DTEND;TZID=Europe/Lisbon:20270404T113600
+SUMMARY:LOG: 32 km LONG fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 32 km LONG fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:998108b4-8a19-57dc-8127-4d5fe8427ae4@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270405T121500
+DTEND;TZID=Europe/Lisbon:20270405T132600
+SUMMARY:RUN 5 km easy + calisthenics - W19
+DESCRIPTION:Week 19/21 (Taper). Easy recovery 5 km after the long run (~5:
+ 50-6:20/km)\, then calisthenics.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 5 km easy + calisthenics - W19
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dff9f29a-68fa-57ee-8711-c37cd7bfcff5@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270405T132600
+DTEND;TZID=Europe/Lisbon:20270405T134100
+SUMMARY:LOG: 5 km easy + calisthenics fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 5 km easy + calisthenics fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fd353811-2db9-5413-aece-749f586744f9@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270406T121500
+DTEND;TZID=Europe/Lisbon:20270406T130800
+SUMMARY:RUN 9 km workout - W19
+DESCRIPTION:Week 19/21 (Taper). 2 km WU\, 4 x 1 km tempo / 90 s jog\, 2 km
+  CD Paces are starting guesses\; adjust by effort.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 9 km workout - W19
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:51d5877e-b5e7-5387-89e8-2a49bc4d10d2@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270406T130800
+DTEND;TZID=Europe/Lisbon:20270406T132300
+SUMMARY:LOG: 9 km workout fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 9 km workout fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d83d8199-6719-50c5-afc1-981a543c68da@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270407T121500
+DTEND;TZID=Europe/Lisbon:20270407T132600
+SUMMARY:RUN 5 km easy + calisthenics - W19
+DESCRIPTION:Week 19/21 (Taper). Easy 5 km (~5:50-6:20/km\, conversational)
+ \, then calisthenics.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 5 km easy + calisthenics - W19
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:10c3bfbd-94f6-50b8-b35a-88b53f0a3cba@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270407T132600
+DTEND;TZID=Europe/Lisbon:20270407T134100
+SUMMARY:LOG: 5 km easy + calisthenics fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 5 km easy + calisthenics fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5cb7a2fb-98d6-5447-952e-e3937e46474a@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270408T121500
+DTEND;TZID=Europe/Lisbon:20270408T125000
+SUMMARY:RUN 6 km workout - W19
+DESCRIPTION:Week 19/21 (Taper). 2 km WU\, 3 km @ marathon pace\, 1 km CD P
+ aces are starting guesses\; adjust by effort.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 6 km workout - W19
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dd707094-b9e6-5f66-9a9f-46ece8342d90@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270408T125000
+DTEND;TZID=Europe/Lisbon:20270408T130500
+SUMMARY:LOG: 6 km workout fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 6 km workout fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:25f489b6-7fa7-52ba-b406-24a6aa5b18fc@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270409T121500
+DTEND;TZID=Europe/Lisbon:20270409T131900
+SUMMARY:RUN 4 km easy + calisthenics - W19
+DESCRIPTION:Week 19/21 (Taper). Easy 4 km\, then legs-light calisthenics. 
+ Rest day tomorrow.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 4 km easy + calisthenics - W19
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:84dee670-897c-5e36-a4d5-af6cc856f99d@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270409T131900
+DTEND;TZID=Europe/Lisbon:20270409T133400
+SUMMARY:LOG: 4 km easy + calisthenics fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 4 km easy + calisthenics fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cdfa52ff-c786-5d1c-91fa-491c1f4ec2e8@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270411T053000
+DTEND;TZID=Europe/Lisbon:20270411T060000
+SUMMARY:Rehearsal breakfast (same as race day) - W19
+DESCRIPTION:Eat the exact race-day breakfast (~2-3 g carbs/kg\, low fiber/
+ fat). Note what and how it sat.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rehearsal breakfast (same as race day) - W19
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8a5bfeaa-14e5-555a-a47e-a4a2c78e50e9@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270410T200000
+DTEND;TZID=Europe/Lisbon:20270410T201500
+SUMMARY:Prep kit + fuel for tomorrow's rehearsal - W19
+DESCRIPTION:Lay out kit\, pack fuel and drink mix\, set the alarm\, check 
+ the weather.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prep kit + fuel for tomorrow's rehearsal - W19
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c1cfbbb7-c876-5572-b416-0ed2fa1f244c@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270411T080000
+DTEND;TZID=Europe/Lisbon:20270411T101800
+SUMMARY:RUN 22 km LONG - DRESS REHEARSAL - W19
+DESCRIPTION:Week 19/21 (Taper). Long run 22 km at easy pace (~6:00-6:30/km
+ ). Taper. 4 km at MP in the middle. Fuel target 60-75 g carbs/hour (the ra
+ ce plan). DRESS REHEARSAL: same wake-up time\, same breakfast ~2.5 h befor
+ e\, same shoes/kit/socks\, same fuel and timing as race day. Nothing new. 
+ Start fueling in the first 30-40 min\, don't wait.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 22 km LONG - DRESS REHEARSAL - W19
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6eb30f93-1e52-5b36-ab5f-212f07476db2@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270411T101800
+DTEND;TZID=Europe/Lisbon:20270411T103300
+SUMMARY:LOG: 22 km LONG fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 22 km LONG fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2de0dd5a-b0d3-5792-aadd-0aa47c100e0f@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270412T121500
+DTEND;TZID=Europe/Lisbon:20270412T131900
+SUMMARY:RUN 4 km easy + calisthenics - W20
+DESCRIPTION:Week 20/21 (Taper). Easy recovery 4 km after the long run (~5:
+ 50-6:20/km)\, then calisthenics.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 4 km easy + calisthenics - W20
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dda51ec9-e54f-5922-a76a-c30ad6681eb9@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270412T131900
+DTEND;TZID=Europe/Lisbon:20270412T133400
+SUMMARY:LOG: 4 km easy + calisthenics fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 4 km easy + calisthenics fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2a966aa9-fedd-5679-bea5-84b698371768@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270413T121500
+DTEND;TZID=Europe/Lisbon:20270413T130200
+SUMMARY:RUN 8 km workout - W20
+DESCRIPTION:Week 20/21 (Taper). 2 km WU\, 3 x 1 km @ MP / 90 s jog\, 2 km 
+ CD Paces are starting guesses\; adjust by effort.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 8 km workout - W20
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bd924355-5a15-518b-9711-60d8025138a2@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270413T130200
+DTEND;TZID=Europe/Lisbon:20270413T131700
+SUMMARY:LOG: 8 km workout fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 8 km workout fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1359db28-2ea6-53e9-b0e3-0013d2ca6554@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270414T121500
+DTEND;TZID=Europe/Lisbon:20270414T131900
+SUMMARY:RUN 4 km easy + calisthenics - W20
+DESCRIPTION:Week 20/21 (Taper). Easy 4 km (~5:50-6:20/km\, conversational)
+ \, then calisthenics.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 4 km easy + calisthenics - W20
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bd5030c9-8b36-587a-9c35-0a76bf7aa478@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270414T131900
+DTEND;TZID=Europe/Lisbon:20270414T133400
+SUMMARY:LOG: 4 km easy + calisthenics fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 4 km easy + calisthenics fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bbcc46f7-1211-57b0-8414-142588ea65df@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270415T121500
+DTEND;TZID=Europe/Lisbon:20270415T124400
+SUMMARY:RUN 5 km workout - W20
+DESCRIPTION:Week 20/21 (Taper). Easy with 4 relaxed strides\, nothing hard
+  Paces are starting guesses\; adjust by effort.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 5 km workout - W20
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8d499c95-13bc-51bb-bac8-5cb7a54552f5@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270415T124400
+DTEND;TZID=Europe/Lisbon:20270415T125900
+SUMMARY:LOG: 5 km workout fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 5 km workout fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1c83d4de-9220-5193-8908-270fe45f896f@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270416T121500
+DTEND;TZID=Europe/Lisbon:20270416T131900
+SUMMARY:RUN 4 km easy + calisthenics - W20
+DESCRIPTION:Week 20/21 (Taper). Easy 4 km\, then legs-light calisthenics. 
+ Rest day tomorrow.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 4 km easy + calisthenics - W20
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:120c9732-c405-5e68-8dc9-f425ab525cad@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270416T131900
+DTEND;TZID=Europe/Lisbon:20270416T133400
+SUMMARY:LOG: 4 km easy + calisthenics fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 4 km easy + calisthenics fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:43b34ba3-e6df-59d0-b58a-2b1bd5b50d70@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270418T053000
+DTEND;TZID=Europe/Lisbon:20270418T060000
+SUMMARY:Rehearsal breakfast (same as race day) - W20
+DESCRIPTION:Eat the exact race-day breakfast (~2-3 g carbs/kg\, low fiber/
+ fat). Note what and how it sat.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rehearsal breakfast (same as race day) - W20
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6822a216-e07f-5a1e-9602-2f7a04b96173@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270417T200000
+DTEND;TZID=Europe/Lisbon:20270417T201500
+SUMMARY:Prep kit + fuel for tomorrow's rehearsal - W20
+DESCRIPTION:Lay out kit\, pack fuel and drink mix\, set the alarm\, check 
+ the weather.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prep kit + fuel for tomorrow's rehearsal - W20
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e8939da8-f7a5-5027-a2c9-dee356fb19d0@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270418T080000
+DTEND;TZID=Europe/Lisbon:20270418T094000
+SUMMARY:RUN 16 km LONG - DRESS REHEARSAL - W20
+DESCRIPTION:Week 20/21 (Taper). Long run 16 km at easy pace (~6:00-6:30/km
+ ). Taper. 3 km at MP. Fuel target 60-75 g carbs/hour (the race plan). DRES
+ S REHEARSAL: same wake-up time\, same breakfast ~2.5 h before\, same shoes
+ /kit/socks\, same fuel and timing as race day. Nothing new. Start fueling 
+ in the first 30-40 min\, don't wait.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 16 km LONG - DRESS REHEARSAL - W20
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:065ff4b0-0ae6-5511-8eea-b7e0b7bdaff5@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270418T094000
+DTEND;TZID=Europe/Lisbon:20270418T095500
+SUMMARY:LOG: 16 km LONG fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 16 km LONG fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:77567ecf-7692-51e1-8908-1799b9cb82e4@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270420T121500
+DTEND;TZID=Europe/Lisbon:20270420T124600
+SUMMARY:RUN 5 km easy - W21
+DESCRIPTION:Week 21/21 (Race week). Easy 5 km. Skip calisthenics or keep i
+ t very light.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 5 km easy - W21
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b20b6dff-cb1c-5dca-9e59-4b8c14e6a5c3@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270420T124600
+DTEND;TZID=Europe/Lisbon:20270420T130100
+SUMMARY:LOG: 5 km easy fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 5 km easy fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:31dc23a0-be34-58ea-b0d2-16f258c344da@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270421T121500
+DTEND;TZID=Europe/Lisbon:20270421T124800
+SUMMARY:RUN 5 km + 4 strides - W21
+DESCRIPTION:Week 21/21 (Race week). Easy 5 km with 4 relaxed strides.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 5 km + 4 strides - W21
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e3242b5c-4f21-53b0-819e-7a8f2b28bf00@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270421T124800
+DTEND;TZID=Europe/Lisbon:20270421T130300
+SUMMARY:LOG: 5 km + 4 strides fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 5 km + 4 strides fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a859be00-26ca-53d0-aa12-75ec75c9eef3@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270422T121500
+DTEND;TZID=Europe/Lisbon:20270422T124000
+SUMMARY:RUN 4 km easy - W21
+DESCRIPTION:Week 21/21 (Race week). Easy 4 km.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 4 km easy - W21
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ac9995cc-4c2d-59a5-bb2d-6386a2aa011a@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270422T124000
+DTEND;TZID=Europe/Lisbon:20270422T125500
+SUMMARY:LOG: 4 km easy fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 4 km easy fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:757d8be2-6245-59e4-9990-81ff18638e4d@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270423T090000
+DTEND;TZID=Europe/Lisbon:20270423T091500
+SUMMARY:Start carb-loading (Fri\, Sat)
+DESCRIPTION:Aim ~8-10 g carbs/kg per day\, familiar foods\, low fiber\, hy
+ drate. Rest day.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Start carb-loading (Fri\, Sat)
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a05196d5-385a-54ee-b293-ead46f56a66e@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270424T100000
+DTEND;TZID=Europe/Lisbon:20270424T102000
+SUMMARY:RUN 3 km shakeout + 4 strides - W21
+DESCRIPTION:Week 21/21 (Race week). Easy 3 km + 4 strides. No calisthenics
+ .
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RUN 3 km shakeout + 4 strides - W21
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ba3d0901-a73f-5fc6-8f44-376d906af572@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270424T102000
+DTEND;TZID=Europe/Lisbon:20270424T103500
+SUMMARY:LOG: 3 km shakeout + 4 strides fueling and notes
+DESCRIPTION:Log the run: what/when/how much you ate and drank\, stomach (0
+ -5)\, energy\, RPE (1-10)\, shoes/kit\, anything to change.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LOG: 3 km shakeout + 4 strides fueling and notes
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6143b166-3905-59bd-8650-b3f4f9f28e55@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270424T170000
+DTEND;TZID=Europe/Lisbon:20270424T173000
+SUMMARY:Pack race bag + lay out kit
+DESCRIPTION:Bib\, kit\, shoes\, fuel\, drink mix\, breakfast\, plan B clot
+ hes. Nothing new.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pack race bag + lay out kit
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aab813a4-9647-509d-b506-d7a660ac5b1c@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270425T053000
+DTEND;TZID=Europe/Lisbon:20270425T060000
+SUMMARY:Race-day breakfast (same as rehearsals)
+DESCRIPTION:Same breakfast\, ~2.5-3 h before the start.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race-day breakfast (same as rehearsals)
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cf8c13b1-c009-5684-9eb7-ca67bd8b9094@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270425T080000
+DTEND;TZID=Europe/Lisbon:20270425T130000
+SUMMARY:MARATHON - Apr 25 (start time placeholder)
+DESCRIPTION:Update start time from the race info. Start easy (first 5 km s
+ lower than goal pace)\, fuel from minute 30-40\, then 60-75 g carbs/hour.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:MARATHON - Apr 25 (start time placeholder)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6407b4ac-37ad-59f0-a53d-2329d8698cca@marathonplan
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=Europe/Lisbon:20270425T140000
+DTEND;TZID=Europe/Lisbon:20270425T141500
+SUMMARY:Log the marathon: fueling\, pacing\, what to keep
+DESCRIPTION:Write it down while it's fresh.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Log the marathon: fueling\, pacing\, what to keep
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

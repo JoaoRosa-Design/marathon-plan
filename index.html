@@ -1,0 +1,1358 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#f6f5f1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<style>:root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font:14px system-ui,sans-serif}img{max-width:100%}[hidden]{display:none!important}</style>
+<title>Marathon Plan · Apr 25, 2027</title>
+<style>
+/* Layout: phone-only column. Five bottom tabs (Plan, Paces, Fuel, Race, Log). Plan shows one week at a time; each run opens its own log form. */
+:root{
+  --gl:max(16px,env(safe-area-inset-left,0px));--gr:max(16px,env(safe-area-inset-right,0px));
+  --bg:#f6f5f1;--card:#ffffff;--text:#1c1c1a;--muted:#6b6a64;--line:#e4e2da;
+  --accent:#c2410c;--accent-fg:#ffffff;--accent-soft:#fdeee4;--ok:#15803d;--ok-soft:#e5f4ea;
+  --rehearsal:#1d4ed8;--rehearsal-soft:#e6edfd;--chip:#ebe9e1;--field:#faf9f5;--warn:#8a5a00;--warn-soft:#fff3d4;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#141413;--card:#1f1f1d;--text:#efeee9;--muted:#a09f97;--line:#33332f;
+    --accent:#fb923c;--accent-fg:#1c1208;--accent-soft:#3a2415;--ok:#4ade80;--ok-soft:#14301f;
+    --rehearsal:#8ab4ff;--rehearsal-soft:#1b2744;--chip:#2a2a27;--field:#191918;--warn:#f2c14e;--warn-soft:#3a2f10;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#141413;--card:#1f1f1d;--text:#efeee9;--muted:#a09f97;--line:#33332f;
+  --accent:#fb923c;--accent-fg:#1c1208;--accent-soft:#3a2415;--ok:#4ade80;--ok-soft:#14301f;
+  --rehearsal:#8ab4ff;--rehearsal-soft:#1b2744;--chip:#2a2a27;--field:#191918;--warn:#f2c14e;--warn-soft:#3a2f10;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{margin:0;padding-block:0 calc(92px + env(safe-area-inset-bottom,0px));padding-left:var(--gl);padding-right:var(--gr);background:var(--bg);color:var(--text);
+  font:16px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-text-size-adjust:100%}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+.wrap{max-width:520px;margin:0 auto}
+.top{padding:18px 0 8px}
+h1{font-size:24px;margin:0 0 2px;letter-spacing:-.01em}
+.sub{color:var(--muted);font-size:14px}
+.hero{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:12px 0 4px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 12px;min-width:0}
+.stat b{display:block;font-size:22px;line-height:1.15;font-variant-numeric:tabular-nums;white-space:nowrap}
+.stat span{font-size:12px;color:var(--muted)}
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);padding:8px var(--gr) 10px var(--gl);margin:0 calc(-1*var(--gr)) 0 calc(-1*var(--gl))}
+.chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding-bottom:2px}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:0 0 auto;min-width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:var(--chip);color:var(--text);font:inherit;font-size:14px;font-weight:600;cursor:pointer;padding:0 10px}
+.chip.cut{border-style:dashed}
+.chip.now{border-color:var(--accent)}
+.chip.ok{background:var(--ok-soft);color:var(--ok)}
+.chip.sel{background:var(--accent);border-color:var(--accent);color:var(--accent-fg)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.notice{margin-top:6px;padding:10px 12px;border-radius:12px;background:var(--warn-soft);color:var(--warn);font-size:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;margin-top:6px}
+.wk-head{padding:14px 14px 12px}
+.wk-title{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.wk-title h2{margin:0;font-size:19px}
+.km{font-weight:700;color:var(--accent);font-variant-numeric:tabular-nums;white-space:nowrap}
+.meta{color:var(--muted);font-size:13px;margin-top:2px}
+.track{height:6px;border-radius:3px;background:var(--chip);margin-top:10px;overflow:hidden}
+.track i{display:block;height:100%;background:var(--ok);width:0}
+.slot{position:relative}
+.slot::before{content:"";position:absolute;top:0;left:14px;right:14px;height:1px;background:var(--line);z-index:1}
+.day{display:flex;gap:10px;padding:12px 14px;align-items:flex-start;width:100%;min-height:56px;border:0;background:none;color:inherit;font:inherit;text-align:left}
+button.day{cursor:pointer;-webkit-tap-highlight-color:transparent}
+button.day:active{background:var(--chip)}
+.t,.d,.sum{display:block}
+.side{flex:0 0 auto;display:flex;flex-direction:column;align-items:flex-end;gap:5px;padding-top:1px}
+.chev{width:18px;height:18px;stroke:var(--muted);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transition:transform .15s}
+.slot.open .chev{transform:rotate(180deg)}
+.slot.race .chev{stroke:var(--accent-fg)}
+.titlerow{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.rd{font-size:12px;font-weight:600;color:var(--accent);background:var(--accent-soft);padding:3px 10px;border-radius:999px;white-space:nowrap}
+.dn{flex:0 0 46px;font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em;padding-top:2px}
+.dn b{display:block;font-size:16px;color:var(--text);letter-spacing:0;font-variant-numeric:tabular-nums}
+.body{flex:1;min-width:0}
+.t{font-weight:600}
+.d{font-size:14px;color:var(--muted);margin-top:2px}
+.sum{font-size:14px;margin-top:6px;color:var(--ok);font-weight:600;font-variant-numeric:tabular-nums}
+.sum.skip{color:var(--muted)}
+.tag{font-size:12px;padding:2px 8px;border-radius:999px;background:var(--chip);color:var(--muted)}
+.tag.reh{background:var(--rehearsal-soft);color:var(--rehearsal);font-weight:600}
+.tag.fuel{background:var(--accent-soft);color:var(--accent)}
+.tag.cali{background:var(--ok-soft);color:var(--ok)}
+.day.off .t{color:var(--muted);font-weight:500}
+.slot.long .day{background:var(--accent-soft)}
+.slot.race .day{background:var(--accent);color:var(--accent-fg)}
+.slot.race .dn,.slot.race .dn b,.slot.race .d,.slot.race .t,.slot.race .sum{color:var(--accent-fg)}
+.log{margin:0 10px 12px;padding:2px 12px 14px;background:var(--field);border:1px solid var(--line);border-radius:12px;scroll-margin-bottom:100px}
+.fld{display:flex;flex-direction:column;gap:4px;margin-top:12px;min-width:0}
+.fld label,.fld .lab{font-size:12px;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+.row2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+input[type=text],input[type=date],input[type=time],textarea{width:100%;min-height:44px;padding:10px 12px;font:inherit;font-size:16px;color:var(--text);background:var(--card);border:1px solid var(--line);border-radius:10px}
+textarea{min-height:76px;resize:vertical}
+.seg{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:6px}
+.hint{display:flex;justify-content:space-between;font-size:12px;color:var(--muted)}
+.c{min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--chip);color:var(--text);font:inherit;font-weight:600;cursor:pointer;padding:0 6px}
+.c.sel{background:var(--accent);border-color:var(--accent);color:var(--accent-fg)}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.acts{display:grid;gap:8px;margin-top:16px}
+.btn.big{min-height:52px;font-size:17px;width:100%}
+.btn.sm{min-height:36px;padding:0 12px;font-size:14px}
+.btn{min-height:44px;padding:0 16px;border-radius:10px;border:1px solid var(--line);background:var(--chip);color:var(--text);font:inherit;font-weight:600;cursor:pointer}
+.btn.pri{background:var(--accent);border-color:var(--accent);color:var(--accent-fg)}
+.btn:disabled{opacity:.5;cursor:default}
+.mini{font-size:13px;color:var(--muted);min-height:18px;margin-top:8px;font-variant-numeric:tabular-nums}
+.calcard{margin-top:16px;border:1px solid var(--line);border-radius:12px;background:var(--card);padding:2px 4px 12px 12px}
+.calcard.shut{padding-bottom:2px}
+.calhead{display:flex;align-items:center;gap:2px;min-height:48px}
+.calhead .ct{flex:1;min-width:0;display:flex;align-items:center;gap:8px;font-weight:600;font-size:15px}
+.calhead .ct svg{width:20px;height:20px;flex:0 0 auto;stroke:var(--muted);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.calhead .btn{margin-right:8px}
+.ibtn{width:44px;height:44px;display:inline-grid;place-items:center;border:0;border-radius:10px;background:none;color:var(--muted);cursor:pointer;padding:0;text-decoration:none}
+.ibtn svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.ibtn:active{background:var(--chip)}
+.ibtn:disabled{opacity:.4}
+.calbody{padding-right:8px}
+.calnow{font-weight:600;font-variant-numeric:tabular-nums}
+a.btn{display:inline-flex;align-items:center;text-decoration:none}
+input:disabled{opacity:.6}
+
+/* tab sections */
+.sec{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:2px 14px 14px;margin-top:12px}
+.sec h2{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:16px 0 4px}
+.sec p{margin:8px 0 0;font-size:15px}
+.sec ul{margin:8px 0 0;padding-left:20px;font-size:15px}
+.sec li{margin:6px 0}
+.rows{margin-top:4px}
+.row{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.row:last-child{border-bottom:0}
+.row .lbl{min-width:0}
+.row .lbl b{display:block;font-weight:600}
+.row .lbl span{font-size:13px;color:var(--muted)}
+.row .val{font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap;text-align:right}
+.row .val small{display:block;font-weight:500;font-size:12px;color:var(--muted)}
+.row.here{margin:0 -14px;padding-left:14px;padding-right:14px;background:var(--accent-soft)}
+.row.here .val{color:var(--accent)}
+.bignum{display:flex;align-items:baseline;gap:8px;margin-top:12px}
+.bignum b{font-size:44px;line-height:1;font-variant-numeric:tabular-nums;color:var(--accent)}
+.bignum span{color:var(--muted);font-size:15px}
+.logrow{display:flex;justify-content:space-between;align-items:center;gap:12px;width:100%;min-height:56px;padding:10px 0;border:0;border-bottom:1px solid var(--line);background:none;color:var(--text);font:inherit;text-align:left;cursor:pointer}
+.logrow:last-child{border-bottom:0}
+.logrow .lbl{min-width:0}
+.logrow .lbl b{display:block;font-weight:600}
+.logrow .lbl span{font-size:13px;color:var(--muted)}
+.logrow .val{font-size:14px;font-weight:600;color:var(--ok);text-align:right;font-variant-numeric:tabular-nums}
+.logrow .val.skip{color:var(--muted)}
+.empty{padding:18px 0 6px;color:var(--muted);font-size:15px}
+.empty .btn{margin-top:12px}
+.stats2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:12px}
+
+/* bottom tabs */
+.tabs{position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--card);border-top:1px solid var(--line);padding:0 var(--gr) env(safe-area-inset-bottom,0px) var(--gl)}
+.tabs-in{max-width:520px;margin:0 auto;display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+.tab{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:62px;padding:6px 0;border:0;background:none;color:var(--muted);font:inherit;font-size:11px;font-weight:600;cursor:pointer}
+.tab .ic{display:grid;place-items:center;width:54px;height:30px;border-radius:15px}
+.tab svg{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.tab[aria-current="page"]{color:var(--accent)}
+.tab[aria-current="page"] .ic{background:var(--accent-soft)}
+.kb .tabs{display:none}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style>
+
+<div class="wrap">
+
+  <section id="tab-plan" data-tab="plan">
+    <header class="top">
+      <div class="titlerow"><h1>Marathon Plan</h1><span class="rd">Race day · Apr 25</span></div>
+      <div class="hero">
+        <div class="stat"><b id="days">–</b><span>days to race</span></div>
+        <div class="stat"><b id="wnow">–</b><span>current week</span></div>
+        <div class="stat"><b id="kmtot">0</b><span>km logged</span></div>
+      </div>
+    </header>
+    <div class="bar"><div class="chips" id="chips"></div></div>
+    <div class="notice" hidden></div>
+    <div class="card" id="card"></div>
+    <div class="sec" id="str-sec">
+      <h2>Strength</h2>
+      <p>Two sessions, alternated: Mon A, Wed B, Fri A, then next week B, A, B. Same moves, done better. Stop 2 reps short of failure.</p>
+      <div id="str-body"></div>
+    </div>
+  </section>
+
+  <section id="tab-paces" data-tab="paces" hidden>
+    <header class="top">
+      <h1>Paces</h1>
+      <div class="sub">Starting guesses. Run by effort first.</div>
+    </header>
+    <div class="sec">
+      <div class="rows">
+        <div class="row"><div class="lbl"><b>Easy and long runs</b><span>Conversational</span></div><div class="val">5:50–6:20<small>/km</small></div></div>
+        <div class="row"><div class="lbl"><b>Marathon pace</b><span>About 3:42–3:47 for the race</span></div><div class="val">5:15–5:25<small>/km</small></div></div>
+        <div class="row"><div class="lbl"><b>Tempo</b><span>Comfortably hard</span></div><div class="val">5:00–5:10<small>/km</small></div></div>
+        <div class="row"><div class="lbl"><b>10K effort</b><span>Short intervals</span></div><div class="val">4:40–4:50<small>/km</small></div></div>
+        <div class="row"><div class="lbl"><b>Strides</b><span>20 s fast but relaxed, 1 min walk</span></div><div class="val">Feel</div></div>
+      </div>
+    </div>
+    <div class="sec">
+      <h2>Notes</h2>
+      <ul>
+        <li>Strength sessions A and B are at the bottom of the Plan tab.</li>
+        <li>Re-check marathon pace after the week 15 session.</li>
+        <li>Start the race with the first 5 km slower than goal pace.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="tab-fuel" data-tab="fuel" hidden>
+    <header class="top">
+      <h1>Fuel</h1>
+      <div class="sub">Practice it on every long run.</div>
+    </header>
+    <div class="sec">
+      <h2>Carbs per hour, by week</h2>
+      <div class="rows" id="fuelrows"></div>
+    </div>
+    <div class="sec">
+      <h2>Cheap sources</h2>
+      <ul>
+        <li>Water with sugar and a pinch of salt.</li>
+        <li>Glucose or maltodextrin with some fructose (about 2:1) absorbs better at higher rates.</li>
+        <li>Dates, bananas, gummy sweets.</li>
+      </ul>
+      <h2>Timing</h2>
+      <p>Start fueling in the first 30–40 min, then every 20–30 min. Don’t wait until you’re hungry. Check which gels or drink the race provides and train with those.</p>
+    </div>
+    <div class="sec">
+      <h2>Dress-rehearsal checklist</h2>
+      <ul>
+        <li>Same wake-up time as race day (breakfast ~2.5 h before the start).</li>
+        <li>Same breakfast: ~2–3 g carbs/kg, low fiber and fat.</li>
+        <li>Same shoes, socks, kit and anything you carry.</li>
+        <li>Same fuel, same timing, same amounts.</li>
+        <li>Nothing new, ever.</li>
+        <li>Afterwards, put what you ate and drank, and how it went, in the run’s notes.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="tab-race" data-tab="race" hidden>
+    <header class="top">
+      <h1>Race day</h1>
+      <div class="sub">Sunday, April 25, 2027</div>
+      <div class="bignum"><b id="days2">–</b><span>days to go</span></div>
+    </header>
+    <div class="sec">
+      <h2>Race week and race day</h2>
+      <ul>
+        <li><b>Fri–Sat:</b> carb-load, about 8–10 g carbs/kg per day, familiar low-fiber foods.</li>
+        <li><b>Sat evening:</b> pack the bag, lay out kit, bib, fuel and drink mix.</li>
+        <li><b>Race morning:</b> rehearsal breakfast, then start easy and fuel from minute 30–40.</li>
+        <li>Update the start time from the race info.</li>
+      </ul>
+      <div class="actions"><button type="button" class="btn" data-act="raceweek">Open race week</button></div>
+    </div>
+  </section>
+
+  <section id="tab-log" data-tab="log" hidden>
+    <header class="top">
+      <h1>Log</h1>
+      <div class="sub">Every run you save shows up here.</div>
+    </header>
+    <div class="notice" hidden></div>
+    <div class="stats2">
+      <div class="stat"><b id="lrun">0</b><span>runs logged</span></div>
+      <div class="stat"><b id="lkm">0</b><span>km logged</span></div>
+    </div>
+    <div class="sec">
+      <h2>Runs</h2>
+      <div id="loglist"></div>
+    </div>
+    <div class="sec">
+      <h2>Export</h2>
+      <p>CSV opens in a spreadsheet. Your logs are stored only on this phone, so back them up now and then. Restore reads a backup file.</p>
+      <div class="actions"><button class="btn" id="exp" type="button" hidden>Export CSV</button><button class="btn" id="bk" type="button">Back up logs</button><button class="btn" id="rs" type="button">Restore backup</button><input type="file" id="rsf" accept=".json,application/json" hidden></div>
+      <div class="mini" id="expmsg" role="status"></div>
+    </div>
+    <div class="sec" id="sync-sec">
+      <h2>Calendar</h2>
+      <div id="sync-body"></div>
+    </div>
+  </section>
+
+</div>
+
+<nav class="tabs" aria-label="Sections">
+  <div class="tabs-in">
+    <button type="button" class="tab" data-t="plan"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></span>Plan</button>
+    <button type="button" class="tab" data-t="paces"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13.5" r="7.5"/><path d="M12 13.5V9.5M9.5 3h5M18.5 6.5l1.2-1.2"/></svg></span>Paces</button>
+    <button type="button" class="tab" data-t="fuel"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5c3.2 4 6 6.8 6 10.2a6 6 0 0 1-12 0c0-3.4 2.8-6.2 6-10.2z"/></svg></span>Fuel</button>
+    <button type="button" class="tab" data-t="race"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 21V4.5M5.5 5h11.5l-2 4 2 4H5.5"/></svg></span>Race</button>
+    <button type="button" class="tab" data-t="log"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3.5" width="14" height="17" rx="2.5"/><path d="M9 8.5h6M9 12.5h6M9 16.5h3.5"/></svg></span>Log</button>
+  </div>
+</nav>
+
+<script>
+(function(){
+  // Local-only stand-in for the hosted runtime: logs live in this browser (IndexedDB).
+  if(window.claude) return;
+  var NAME="marathon-plan", STORE="docs", idb=null, mem={}, listeners={}, ready;
+  function open(){
+    if(ready) return ready;
+    ready=new Promise(function(res){
+      try{
+        var rq=indexedDB.open(NAME,1);
+        rq.onupgradeneeded=function(){ rq.result.createObjectStore(STORE); };
+        rq.onsuccess=function(){ idb=rq.result; res(); };
+        rq.onerror=function(){ res(); };
+      }catch(e){ res(); }
+    });
+    return ready;
+  }
+  function tx(mode){ return idb.transaction(STORE,mode).objectStore(STORE); }
+  function allOf(coll){
+    return open().then(function(){
+      if(!idb){ return Object.keys(mem).filter(function(k){return k.indexOf(coll+"/")===0;}).map(function(k){return {id:k.slice(coll.length+1),data:mem[k]};}); }
+      return new Promise(function(res,rej){
+        var out=[], rq=tx("readonly").openCursor();
+        rq.onsuccess=function(){ var c=rq.result; if(!c){ res(out); return; }
+          if(String(c.key).indexOf(coll+"/")===0) out.push({id:String(c.key).slice(coll.length+1),data:c.value}); c.continue(); };
+        rq.onerror=function(){ rej(rq.error); };
+      });
+    });
+  }
+  function put(path,val){
+    return open().then(function(){
+      if(!idb){ if(val===null) delete mem[path]; else mem[path]=val; return; }
+      return new Promise(function(res,rej){
+        var t=idb.transaction(STORE,"readwrite"), s=t.objectStore(STORE);
+        if(val===null) s.delete(path); else s.put(val,path);
+        t.oncomplete=function(){res();}; t.onerror=function(){rej(t.error);};
+      });
+    });
+  }
+  function notify(coll){ (listeners[coll]||[]).forEach(function(f){ f(); }); }
+  function snapOf(rows){
+    return {docs:rows.map(function(r){ return {id:r.id,data:function(){return r.data;}}; }),metadata:{fromCache:false}};
+  }
+  var db={
+    collection:function(coll){
+      return {onSnapshot:function(ok,err){
+        function fire(){ allOf(coll).then(function(rows){ ok(snapOf(rows)); },function(e){ if(err) err(e); }); }
+        (listeners[coll]=listeners[coll]||[]).push(fire); fire();
+        return function(){ listeners[coll]=listeners[coll].filter(function(f){return f!==fire;}); };
+      }};
+    },
+    doc:function(path){
+      var coll=path.split("/")[0];
+      return {
+        set:function(v){ return put(path,JSON.parse(JSON.stringify(v))).then(function(){ notify(coll); }); },
+        delete:function(){ return put(path,null).then(function(){ notify(coll); }); }
+      };
+    }
+  };
+  window.__store={
+    all:function(coll){ return allOf(coll); },
+    setMany:function(coll,rows){
+      return Promise.all(rows.map(function(r){ return put(coll+"/"+r.id,r.data); })).then(function(){ notify(coll); });
+    }
+  };
+  try{ if(navigator.storage&&navigator.storage.persist) navigator.storage.persist(); }catch(e){}
+  var dl={save:function(o){
+    var b=new Blob([o.data],{type:o.type||"text/plain"}), u=URL.createObjectURL(b), a=document.createElement("a");
+    a.href=u; a.download=o.filename; document.body.appendChild(a); a.click();
+    setTimeout(function(){ URL.revokeObjectURL(u); a.remove(); },1000);
+    return Promise.resolve();
+  }};
+  window.claude={use:function(n){
+    if(n==="db") return Promise.resolve(db);
+    if(n==="user") return Promise.resolve({canEdit:function(){return true;}});
+    if(n==="downloads") return Promise.resolve(dl);
+    return Promise.resolve(null);
+  }};
+})();
+</script>
+<script>
+(function(){
+  var START = new Date(2026,10,30); // Mon Nov 30, 2026
+  var RACE = new Date(2027,3,25);
+  var DAY = 86400000;
+  var MON = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+  var DN = ["Mon","Tue","Wed","Thu","Fri","Sat","Sun"];
+  var ORDER = {mon:0,tue:1,wed:2,thu:3,fri:4,sat:5,sun:6};
+  var TABS = ["plan","paces","fuel","race","log"];
+  var CAL_ID = "23573a546a561809cbd31f0cd393098c5957344be0f703da4c4882763a924c91@group.calendar.google.com";
+  var CAL_SERVER = "Google Calendar";
+  var KIND_LABEL = {run:"run",log:"log reminder",breakfast:"breakfast",prep:"kit prep"};
+
+  // Week 1 keeps the first layout: [tue, [wedKm, wedText], thu, sat, [sunKm, sunNote]]
+  var W1 = [6,[7,"Fartlek: 2 km WU, 5 × 1 min hard / 2 min easy, 2 km CD"],5,4,[13,"Easy. Carry water."]];
+  // Weeks 2–20: [mon, [tueKm, tueText], wed, [thuKm, thuText], fri, [sunKm, sunNote]]
+  var W = {
+    2:[4,[8,"Fartlek: 2 km WU, 6 × 1 min hard / 2 min easy, 2 km CD"],5,[5,"Easy with 6 × 20 s strides (fast but relaxed, walk back between)"],4,[16,"Easy. Carry water."]],
+    3:[4,[8,"Hills: 2 km WU, 6 × 45 s uphill hard (jog down), 2 km CD"],5,[6,"Easy with 6 × 20 s strides (fast but relaxed, walk back between)"],5,[18,"Easy. First light fuel test."]],
+    4:[4,[7,"Cutback: easy run + 4 strides"],4,[4,"Cutback: 1 km WU, 10 min steady (5:30–5:40/km), 1 km CD"],4,[14,"Cutback week. Easy."]],
+    5:[4,[8,"2 km WU, 8 × 1 min @ 10K effort / 90 s jog, 2 km CD"],5,[6,"2 km WU, 15 min steady (5:30–5:40/km), 1 km CD"],5,[20,"Easy."]],
+    6:[4,[9,"2 km WU, 5 × 3 min @ 10K–15K effort / 2 min jog, 2 km CD"],5,[7,"2 km WU, 20 min steady (5:30–5:40/km), 1 km CD"],5,[21,"Easy."]],
+    7:[4,[9,"2 km WU, 6 × 3 min @ 10K–15K effort / 2 min jog, 2 km CD"],5,[7,"2 km WU, 22 min steady (5:30–5:40/km), 1 km CD"],5,[22,"Easy."]],
+    8:[4,[7,"Cutback: 2 km WU, 5 × 1 min fartlek, 2 km CD"],4,[4,"Cutback: 1 km WU, 10 min steady (5:30–5:40/km), 1 km CD"],4,[16,"Cutback week. Easy."]],
+    9:[4,[9,"2 km WU, 5 × 3 min @ 10K–15K effort / 2 min jog, 2 km CD"],5,[6,"2 km WU, 15 min tempo (5:00–5:10/km), 1 km CD"],5,[22,"Easy."]],
+    10:[4,[9,"2 km WU, 6 × 3 min @ 10K–15K effort / 2 min jog, 2 km CD"],5,[7,"2 km WU, 20 min tempo (5:00–5:10/km), 1 km CD"],5,[24,"Easy."]],
+    11:[5,[10,"2 km WU, 20 min tempo (5:00–5:10), 2 km CD"],5,[7,"2 km WU, 2 × 10 min @ marathon pace (5:15–5:25) / 3 min jog, 1 km CD"],5,[26,"Easy."]],
+    12:[4,[8,"Cutback: 2 km WU, 15 min tempo, 2 km CD"],4,[5,"Cutback: 2 km WU, 10 min @ marathon pace, 1 km CD"],4,[20,"Cutback week. Easy."]],
+    13:[5,[10,"2 km WU, 25 min tempo, 2 km CD"],6,[8,"2 km WU, 4 km @ marathon pace, 2 km CD"],5,[27,"Last 5 km at marathon pace."]],
+    14:[5,[10,"2 km WU, 2 × 15 min tempo / 3 min jog, 2 km CD"],6,[9,"2 km WU, 2 × 2.5 km @ marathon pace / 2 min jog, 2 km CD"],5,[28,"Easy."]],
+    15:[5,[11,"2 km WU, 30 min tempo, 2 km CD"],6,[9,"2 km WU, 5 km @ marathon pace, 2 km CD"],5,[30,"Last 8 km at marathon pace."]],
+    16:[5,[9,"Cutback: 2 km WU, 20 min tempo, 2 km CD"],4,[6,"Cutback: 2 km WU, 3 km @ marathon pace, 1 km CD"],4,[22,"Cutback. Easy. Optional half-marathon tune-up race instead."]],
+    17:[5,[11,"2 km WU, 3 × 10 min tempo / 2 min jog, 2 km CD"],6,[8,"2 km WU, 4 km @ marathon pace, 2 km CD"],5,[30,"Last 10 km at marathon pace. Biggest rehearsal."]],
+    18:[5,[10,"2 km WU, 6 km @ marathon pace, 2 km CD"],6,[7,"2 km WU, 15 min steady (5:30–5:40/km), 2 km CD"],5,[32,"PEAK long run. Easy pace, full race-day fueling."]],
+    19:[5,[9,"2 km WU, 4 × 1 km tempo / 90 s jog, 2 km CD"],5,[6,"2 km WU, 3 km @ marathon pace, 1 km CD"],4,[22,"Taper. 4 km at MP in the middle."]],
+    20:[4,[8,"2 km WU, 3 × 1 km @ MP / 90 s jog, 2 km CD"],4,[5,"Easy with 4 relaxed strides, nothing hard"],4,[16,"Taper. 3 km at MP."]]
+  };
+  var CUT = {4:1,8:1,12:1,16:1};
+  var REH = {6:1,8:1,10:1,12:1,13:1,14:1,15:1,16:1,17:1,18:1,19:1,20:1};
+  var FUEL = [
+    {a:1,b:2,l:"Weeks 1–2",v:"Water only"},
+    {a:3,b:5,l:"Weeks 3–5",v:"~30 g/h"},
+    {a:6,b:8,l:"Weeks 6–8",v:"~45 g/h"},
+    {a:9,b:12,l:"Weeks 9–12",v:"~60 g/h"},
+    {a:13,b:21,l:"Week 13 on",v:"60–75 g/h",s:"The race plan"}
+  ];
+
+  function phase(w){return w<=4?"Base":w<=10?"Build":w<=18?"Marathon-specific":w<=20?"Taper":"Race week";}
+  function fuel(w){
+    if(w<=2) return "Water only";
+    if(w<=5) return "~30 g/h";
+    if(w<=8) return "~45 g/h";
+    if(w<=12) return "~60 g/h";
+    return "60–75 g/h";
+  }
+  function pad(n){return n<10?"0"+n:""+n;}
+  function fmt(d){return d.getDate()+" "+MON[d.getMonth()];}
+  function iso(d){return d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate());}
+  function addDays(d,n){return new Date(d.getFullYear(),d.getMonth(),d.getDate()+n);}
+  function esc(s){return String(s==null?"":s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");}
+  function fmtKm(n){return String(Math.round(n*10)/10);}
+  function dayLabel(s){
+    var p=String(s||"").split("-");
+    if(p.length!==3) return "";
+    var d=new Date(+p[0],+p[1]-1,+p[2]);
+    return DN[(d.getDay()+6)%7]+" "+fmt(d);
+  }
+
+  function weekDays(w){
+    var mon = addDays(START,(w-1)*7), out, i;
+    if(w===21){
+      out = [
+        {t:"Rest",off:1},
+        {t:"5 km easy",d:"Skip calisthenics or keep it very light.",k:5,id:"tue"},
+        {t:"5 km + 4 strides",d:"Easy 5 km with 4 relaxed strides.",k:5,id:"wed"},
+        {t:"4 km easy",d:"Easy.",k:4,id:"thu"},
+        {t:"Rest + start carb-loading",d:"About 8–10 g carbs/kg, familiar foods, low fiber.",off:1},
+        {t:"3 km shakeout + 4 strides",d:"No calisthenics. Pack bag and lay out kit in the evening.",k:3,id:"sat",tags:["Carb-load"]},
+        {t:"MARATHON",d:"Start time: check the race info. First 5 km slower than goal pace. Fuel from minute 30–40, 60–75 g/h.",race:1,id:"sun"}
+      ];
+    } else if(w===1){
+      var c1 = W1, t1=c1[0], wd1=c1[1], th1=c1[2], sa1=c1[3], su1=c1[4];
+      out = [
+        {t:"Rest",off:1},
+        {t:t1+" km easy",d:"Easy, conversational (5:50–6:20/km), then calisthenics.",k:t1,id:"tue",tags:["Calisthenics"]},
+        {t:wd1[0]+" km workout",d:wd1[1],k:wd1[0],id:"wed"},
+        {t:th1+" km recovery",d:"Very easy, then calisthenics.",k:th1,id:"thu",tags:["Calisthenics"]},
+        {t:"Rest",d:"Optional: easy walk or mobility.",off:1},
+        {t:sa1+" km easy",d:"Easy, straight into legs-light calisthenics.",k:sa1,id:"sat",tags:["Calisthenics"]},
+        {t:su1[0]+" km LONG RUN",d:su1[1],k:su1[0],id:"sun",long:1,reh:!!REH[w],tags:[fuel(w)]}
+      ];
+    } else {
+      var c = W[w], mo=c[0], tu=c[1], we=c[2], th=c[3], fr=c[4], sun=c[5];
+      out = [
+        {t:mo+" km easy",d:"Easy recovery after the long run (5:50–6:20/km), then calisthenics.",k:mo,id:"mon",tags:["Calisthenics"]},
+        {t:tu[0]+" km workout",d:tu[1],k:tu[0],id:"tue"},
+        {t:we+" km easy",d:"Easy, conversational (5:50–6:20/km), then calisthenics.",k:we,id:"wed",tags:["Calisthenics"]},
+        {t:th[0]+" km workout",d:th[1],k:th[0],id:"thu"},
+        {t:fr+" km easy",d:"Easy, then legs-light calisthenics. Rest tomorrow.",k:fr,id:"fri",tags:["Calisthenics"]},
+        {t:"Rest",d:REH[w]?"Full rest. Tonight: lay out kit and fuel for tomorrow’s rehearsal.":"Full rest. Long run tomorrow.",off:1},
+        {t:sun[0]+" km LONG RUN",d:sun[1],k:sun[0],id:"sun",long:1,reh:!!REH[w],tags:[fuel(w)]}
+      ];
+    }
+    for(i=0;i<7;i++){out[i].date=addDays(mon,i);out[i].name=DN[i];}
+    return out;
+  }
+  function runIds(w){
+    var d=weekDays(w), ids=[];
+    for(var i=0;i<7;i++) if(d[i].id) ids.push("w"+w+"-"+d[i].id);
+    return ids;
+  }
+  function runTitle(week,dayId){
+    var d=weekDays(week), i;
+    for(i=0;i<7;i++) if(d[i].id===dayId) return d[i].t;
+    return "";
+  }
+
+  // numbers and time
+  function parseNum(s){
+    if(s===null||s===undefined||s==="") return null;
+    var n=parseFloat(String(s).replace(",","."));
+    return isFinite(n)?n:null;
+  }
+  function parseTime(s){
+    if(!s) return null;
+    // "75" = 75 min; "1:15" = 1 h 15 min (seconds assumed 00); legacy "h:mm:ss" still read
+    var p=String(s).trim().replace(/\s*h\s*/i,":").replace(/\s*(min|m)$/i,"").split(":"), n=[], i;
+    if(p.length>3) return null;
+    for(i=0;i<p.length;i++){ if(!/^\d+$/.test(p[i])) return null; n.push(parseInt(p[i],10)); }
+    if(p.length>1 && (n[1]>59)) return null;
+    if(p.length===3 && n[2]>59) return null;
+    var sec = p.length===1 ? n[0]*60 : p.length===2 ? n[0]*3600+n[1]*60 : n[0]*3600+n[1]*60+n[2];
+    return sec>0 && sec<=12*3600 ? sec : null;
+  }
+  var TIME_HINT="Minutes (75) or hours:minutes (1:15)";
+  function fmtDur(sec){
+    var h=Math.floor(sec/3600), m=Math.floor((sec%3600)/60), s=sec%60;
+    if(s===0) return h>0 ? h+" h "+pad(m)+" min" : m+" min";
+    return h>0 ? h+":"+pad(m)+":"+pad(s) : m+":"+pad(s);
+  }
+  function fmtPace(sec,km){
+    if(!sec||!km) return "";
+    var p=Math.round(sec/km), m=Math.floor(p/60), s=p%60;
+    return m+":"+pad(s);
+  }
+
+  // state
+  var db=null, dl=null, mcp=null, dbState="connecting", canWrite=null;
+  var links={}, cal={};
+  var logs={}, drafts={}, status={}, saving={}, metas={};
+  var openId=null, pendingRender=false, tab="plan";
+
+  function currentWeek(){
+    var now=new Date(), today=new Date(now.getFullYear(),now.getMonth(),now.getDate());
+    var w=Math.floor((today-START)/DAY/7)+1;
+    return w<1?1:(w>21?21:w);
+  }
+  var cur=currentWeek(), sel=cur;
+
+  function parseHash(){
+    var h=location.hash||"", m=/^#(plan|paces|fuel|race|log)(?:-w(\d{1,2}))?$/.exec(h), w;
+    if(m){ w=m[2]?parseInt(m[2],10):0; return {tab:m[1],week:(w>=1&&w<=21)?w:0}; }
+    m=/^#w(\d{1,2})$/.exec(h);
+    if(m){ w=parseInt(m[1],10); return {tab:"plan",week:(w>=1&&w<=21)?w:0}; }
+    return null;
+  }
+  function writeHash(){
+    try{history.replaceState(null,"",tab==="plan"?"#plan-w"+sel:"#"+tab);}catch(e){}
+  }
+
+  function valuesFor(id){
+    var m=metas[id]||{}, l=logs[id]||{}, dr=drafts[id]||{};
+    function pick(k,dflt){
+      if(dr[k]!==undefined) return dr[k];
+      if(l[k]!==undefined&&l[k]!==null) return l[k];
+      return dflt;
+    }
+    return {
+      km: pick("km", m.plannedKm!=null?m.plannedKm:""),
+      time: pick("time",""),
+      effort: pick("effort",null),
+      stomach: pick("stomach",null),
+      notes: pick("notes","")
+    };
+  }
+  function paceText(v){
+    var sec=parseTime(v.time), km=parseNum(v.km);
+    var t=String(v.time||"").trim();
+    if(t&&!sec) return "Not understood. "+TIME_HINT+".";
+    if(!t) return TIME_HINT+". No seconds needed.";
+    return sec&&km ? fmtDur(sec)+" · Pace "+fmtPace(sec,km)+" /km" : fmtDur(sec);
+  }
+
+  // rendering
+  function totals(){
+    var n=0, km=0, k;
+    for(k in logs){ if(logs[k]&&logs[k].done){ n++; if(logs[k].km) km+=logs[k].km; } }
+    return {n:n,km:km};
+  }
+  function renderHero(){
+    var today=new Date(), t0=new Date(today.getFullYear(),today.getMonth(),today.getDate());
+    var left=Math.round((RACE-t0)/DAY), t=totals();
+    var dTxt = left>=0?left:"–";
+    document.getElementById("days").textContent = dTxt;
+    document.getElementById("days2").textContent = dTxt;
+    document.getElementById("wnow").textContent = new Date()<START ? "Starts "+fmt(START) : "Wk "+cur+"/21";
+    document.getElementById("kmtot").textContent = fmtKm(t.km);
+    document.getElementById("lrun").textContent = t.n;
+    document.getElementById("lkm").textContent = fmtKm(t.km);
+  }
+  function renderNotice(){
+    var msg="";
+    if(dbState==="none") msg="Saving is unavailable in this view. Open the page from its Claude link to log runs.";
+    else if(dbState==="error") msg="Saved logs can’t be read right now. Try reopening the page.";
+    else if(dbState==="slow") msg="Saved logs can’t be reached yet. What you see may be out of date.";
+    else if(canWrite===false) msg="This page is read-only for you. Only its owner can log runs.";
+    var els=document.querySelectorAll(".notice"), i;
+    for(i=0;i<els.length;i++){ els[i].textContent=msg; els[i].hidden=!msg; }
+  }
+  function renderFuel(){
+    var h="", i, r, here;
+    for(i=0;i<FUEL.length;i++){
+      r=FUEL[i]; here=(cur>=r.a&&cur<=r.b);
+      h+='<div class="row'+(here?' here':'')+'"><div class="lbl"><b>'+r.l+'</b>'+(here?'<span>You are here</span>':(r.s?'<span>'+r.s+'</span>':''))+'</div><div class="val">'+r.v+'</div></div>';
+    }
+    document.getElementById("fuelrows").innerHTML=h;
+  }
+  function renderLog(){
+    var rows=[], k, h="", i, r, title, val, cls;
+    for(k in logs) if(logs[k]) rows.push({id:k,r:logs[k]});
+    rows.sort(function(a,b){
+      if(a.r.date!==b.r.date) return a.r.date<b.r.date?1:-1;
+      return (b.r.week-a.r.week);
+    });
+    if(!rows.length){
+      document.getElementById("loglist").innerHTML='<div class="empty">No runs logged yet. Open the Plan tab and tap a run.<div><button type="button" class="btn" data-act="toplan">Go to the plan</button></div></div>';
+      return;
+    }
+    for(i=0;i<rows.length;i++){
+      r=rows[i].r; title=runTitle(r.week,r.day);
+      if(r.done){
+        val=fmtKm(r.km||0)+" km"; cls="val";
+        if(r.sec) val+=" · "+fmtPace(r.sec,r.km)+"/km";
+      } else { val="Skipped"; cls="val skip"; }
+      h+='<button type="button" class="logrow" data-go="'+esc(rows[i].id)+'"><span class="lbl"><b>'+esc(dayLabel(r.date))+'</b><span>'+esc(title)+(r.done&&r.effort?' · effort '+r.effort+'/5':'')+'</span></span><span class="'+cls+'">'+esc(val)+'</span></button>';
+    }
+    document.getElementById("loglist").innerHTML=h;
+  }
+  function renderChips(){
+    var el=document.getElementById("chips"), h="", w, ids, all, i;
+    for(w=1;w<=21;w++){
+      ids=runIds(w); all=ids.length>0;
+      for(i=0;i<ids.length;i++){ if(!(logs[ids[i]]&&logs[ids[i]].done)) all=false; }
+      h+='<button class="chip'+(CUT[w]?' cut':'')+(all?' ok':'')+(w===cur?' now':'')+(w===sel?' sel':'')+'" data-w="'+w+'" aria-label="Week '+w+'">'+w+'</button>';
+    }
+    el.innerHTML=h;
+    var s=el.querySelector(".sel");
+    if(s) el.scrollLeft=s.offsetLeft-el.clientWidth/2+s.clientWidth/2;
+  }
+  function segHtml(id,f,opts,v){
+    var s="", i;
+    for(i=0;i<opts.length;i++) s+='<button type="button" class="c'+(v[f]===opts[i][0]?' sel':'')+'" data-chip="'+f+'" data-id="'+id+'" data-val="'+opts[i][0]+'">'+opts[i][1]+'</button>';
+    return s;
+  }
+  var CHEV='<svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>';
+  function formHtml(id){
+    var m=metas[id], v=valuesFor(id);
+    var dis=(!db||canWrite===false)?" disabled":"";
+    var h='<div class="log" id="log-'+id+'">';
+    h+='<div class="row2">';
+    h+='<div class="fld"><label for="f-km-'+id+'">Distance (km)</label><input type="text" inputmode="decimal" id="f-km-'+id+'" data-f="km" data-id="'+id+'" value="'+esc(v.km)+'" autocomplete="off"></div>';
+    h+='<div class="fld"><label for="f-time-'+id+'">Time</label><input type="text" id="f-time-'+id+'" data-f="time" data-id="'+id+'" value="'+esc(v.time)+'" placeholder="e.g. 75 or 1:15" inputmode="text" autocomplete="off"></div>';
+    h+='</div><div class="mini" id="pace-'+id+'">'+esc(paceText(v))+'</div>';
+    h+='<div class="fld"><span class="lab" id="l-eff-'+id+'">Effort</span><div class="seg" role="group" aria-labelledby="l-eff-'+id+'">'+segHtml(id,"effort",[[1,"1"],[2,"2"],[3,"3"],[4,"4"],[5,"5"]],v)+'</div><div class="hint"><span>Easy</span><span>All out</span></div></div>';
+    h+='<div class="fld"><span class="lab" id="l-sto-'+id+'">Stomach</span><div class="seg" role="group" aria-labelledby="l-sto-'+id+'">'+segHtml(id,"stomach",[["good","Good"],["bad","Bad"]],v)+'</div></div>';
+    var ph=(m.long||m.race)?"Breakfast, fuel, how it went":"How it felt";
+    h+='<div class="fld"><label for="f-notes-'+id+'">Notes</label><textarea id="f-notes-'+id+'" data-f="notes" data-id="'+id+'" maxlength="1000" placeholder="'+ph+'">'+esc(v.notes)+'</textarea></div>';
+    h+=calHtml(id);
+    h+='<div class="acts"><button type="button" class="btn pri big" data-save="'+id+'"'+dis+'>Save run</button><button type="button" class="btn big" data-skip="'+id+'"'+dis+'>Mark as skipped</button></div>';
+    h+='<div class="mini" id="st-'+id+'" role="status">'+esc(status[id]||"")+'</div>';
+    return h+'</div>';
+  }
+  function renderCard(){
+    var w=sel, days=weekDays(w), mon=days[0].date, sunD=days[6].date, i, j;
+    var planned=0, logged=0, d, id, l;
+    for(i=0;i<7;i++){
+      d=days[i];
+      if(d.id){
+        id="w"+w+"-"+d.id;
+        metas[id]={week:w,dayId:d.id,plannedKm:d.race?42.2:d.k,iso:iso(d.date),race:!!d.race,long:!!d.long};
+        if(d.k) planned+=d.k;
+        l=logs[id]; if(l&&l.done&&l.km) logged+=l.km;
+      }
+    }
+    var pct=planned>0?Math.min(100,Math.round(logged/planned*100)):0;
+    var h='<div class="wk-head"><div class="wk-title"><h2>Week '+w+' of 21</h2><span class="km">'+fmtKm(logged)+' / '+planned+' km</span></div>'+
+      '<div class="meta">'+fmt(mon)+' – '+fmt(sunD)+' · '+phase(w)+(CUT[w]?' · cutback':'')+'</div>'+
+      '<div class="track" aria-hidden="true"><i style="width:'+pct+'%"></i></div></div>';
+    for(i=0;i<7;i++){
+      d=days[i]; id=d.id?("w"+w+"-"+d.id):""; l=id?logs[id]:null;
+      var done=!!(l&&l.done), skipped=!!(l&&l.skipped), isOpen=!!(id&&openId===id);
+      h+='<div class="slot'+(d.long?' long':'')+(d.race?' race':'')+(isOpen?' open':'')+'">';
+      var inner='<span class="dn">'+d.name+'<b>'+d.date.getDate()+'</b></span><span class="body"><span class="t">'+esc(d.t)+'</span>';
+      if(d.d) inner+='<span class="d">'+esc(d.d)+'</span>';
+      if(done){
+        var s="✓ "+fmtKm(l.km||0)+" km";
+        if(l.sec) s+=" · "+fmtDur(l.sec)+" · "+fmtPace(l.sec,l.km)+"/km"; else if(l.time) s+=" · "+esc(l.time);
+        if(l.effort) s+=" · effort "+l.effort+"/5";
+        inner+='<span class="sum">'+s+'</span>';
+      } else if(skipped){ inner+='<span class="sum skip">Skipped</span>'; }
+      inner+='</span>';
+      var tags="";
+      if(d.reh) tags+='<span class="tag reh">Rehearsal</span>';
+      if(d.tags){ for(j=0;j<d.tags.length;j++){ if(d.tags[j]!=="Calisthenics") tags+='<span class="tag fuel">'+esc(d.tags[j])+'</span>'; } }
+      if(tags||id) inner+='<span class="side">'+tags+(id?CHEV:'')+'</span>';
+      if(id) h+='<button type="button" class="day" data-open="'+id+'" aria-expanded="'+isOpen+'">'+inner+'</button>';
+      else h+='<div class="day'+(d.off?' off':'')+'">'+inner+'</div>';
+      if(isOpen) h+=formHtml(id);
+      h+='</div>';
+    }
+    document.getElementById("card").innerHTML=h;
+  }
+  function renderAll(){
+    renderHero(); renderNotice(); renderFuel(); renderLog();
+    if(tab==="plan"){ renderChips(); renderCard(); }
+  }
+  function applyTab(){
+    var secs=document.querySelectorAll("[data-tab]"), btns=document.querySelectorAll(".tab"), i;
+    for(i=0;i<secs.length;i++) secs[i].hidden=(secs[i].getAttribute("data-tab")!==tab);
+    for(i=0;i<btns.length;i++){
+      if(btns[i].getAttribute("data-t")===tab) btns[i].setAttribute("aria-current","page");
+      else btns[i].removeAttribute("aria-current");
+    }
+    renderAll();
+  }
+  function setTab(name){
+    if(TABS.indexOf(name)<0) return;
+    tab=name; openId=null; applyTab(); writeHash(); window.scrollTo(0,0);
+  }
+  function goRun(id){
+    var l=logs[id]; if(!l) return;
+    sel=l.week; tab="plan"; openId=null; applyTab();
+    openId=id; renderCard(); writeHash(); calOpen(id);
+    var p=document.getElementById("log-"+id);
+    if(p&&p.scrollIntoView) p.scrollIntoView({block:"center"});
+  }
+
+  function typing(){
+    var a=document.activeElement;
+    return !!(a&&a.closest&&a.closest("#card")&&/^(INPUT|TEXTAREA)$/.test(a.tagName));
+  }
+  function scheduleRender(){
+    if(typing()){pendingRender=true;return;}
+    pendingRender=false; renderAll();
+  }
+  function setStatus(id,msg){
+    status[id]=msg;
+    var el=document.getElementById("st-"+id);
+    if(el) el.textContent=msg;
+  }
+
+  // ---- Google Calendar link: find a run's events, then move them together ----
+  /*MATCH-START*/
+  var LISBON=null;
+  try{ LISBON=new Intl.DateTimeFormat("en-GB",{timeZone:"Europe/Lisbon",hourCycle:"h23",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit"}); }catch(e){}
+  function wall(s){
+    s=String(s||"");
+    // Offset-qualified times (Z or +01:00) are real instants: convert to Lisbon wall time so summer time can't shift them
+    if(LISBON && /(Z|[+-]\d{2}:?\d{2})$/.test(s)){
+      var t=Date.parse(s);
+      if(isFinite(t)){
+        var o={}; LISBON.formatToParts(new Date(t)).forEach(function(p){o[p.type]=p.value;});
+        return {y:+o.year,mo:+o.month,d:+o.day,h:+o.hour%24,mi:+o.minute};
+      }
+    }
+    var m=/^(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2})/.exec(String(s||""));
+    return m?{y:+m[1],mo:+m[2],d:+m[3],h:+m[4],mi:+m[5]}:null;
+  }
+  function wallMs(w){return Date.UTC(w.y,w.mo-1,w.d,w.h,w.mi);}
+  function wallStr(ms){
+    var d=new Date(ms);
+    return d.getUTCFullYear()+"-"+pad(d.getUTCMonth()+1)+"-"+pad(d.getUTCDate())+"T"+pad(d.getUTCHours())+":"+pad(d.getUTCMinutes())+":00";
+  }
+  function wallDate(w){return w.y+"-"+pad(w.mo)+"-"+pad(w.d);}
+  function evWall(e,k){return wall(e&&e[k]&&e[k].dateTime);}
+  function sw(s,t){return s.indexOf(t)===0;}
+  function ew(s,t){return s.length>=t.length&&s.slice(s.length-t.length)===t;}
+  function matchRun(week,dayId,events){
+    var off=ORDER[dayId]; if(off===undefined) return null;
+    var runDate=addDays(addDays(START,(week-1)*7),off);
+    var rk=iso(runDate), pk=iso(addDays(runDate,-1)), tag=" - W"+week;
+    var race=(week===21&&dayId==="sun");
+    var res={run:null,log:null,breakfast:null,prep:null}, i, e, s, w, k;
+    for(i=0;i<events.length;i++){
+      e=events[i]; s=String((e&&e.summary)||""); w=evWall(e,"start"); if(!w) continue;
+      k=wallDate(w);
+      if(k===rk){
+        if(!res.run && ((!race&&sw(s,"RUN ")&&ew(s,tag)) || (race&&sw(s,"MARATHON")))) res.run=e;
+        else if(!res.log && (sw(s,"LOG:")||sw(s,"Log the marathon"))) res.log=e;
+        else if(!res.breakfast && ((sw(s,"Rehearsal breakfast")&&ew(s,tag)) || (race&&sw(s,"Race-day breakfast")))) res.breakfast=e;
+      } else if(k===pk){
+        if(!res.prep && ((sw(s,"Prep kit + fuel")&&ew(s,tag)) || (race&&sw(s,"Pack race bag")))) res.prep=e;
+      }
+    }
+    return res.run?res:null;
+  }
+  function calOffsets(m){
+    var rs=wallMs(evWall(m.run,"start")), off={};
+    ["log","breakfast","prep"].forEach(function(kind){
+      if(m[kind]){ var w=evWall(m[kind],"start"); if(w) off[kind]=wallMs(w)-rs; }
+    });
+    return off;
+  }
+  /*MATCH-END*/
+
+  function calState(id){ return cal[id]||(cal[id]={st:"idle",msg:"",ev:null,draft:null,confirm:false,target:null,tried:false,open:false}); }
+  function fmtWall(w){
+    var d=new Date(w.y,w.mo-1,w.d);
+    return DN[(d.getDay()+6)%7]+" "+w.d+" "+MON[w.mo-1]+" · "+pad(w.h)+":"+pad(w.mi);
+  }
+  function evFrom(e){
+    return {id:e.id,s:(e.start&&e.start.dateTime)||"",e:(e.end&&e.end.dateTime)||"",link:e.htmlLink||""};
+  }
+  function calErr(e){
+    var c=e&&e.code;
+    if(c==="needs_reauth") return "Reconnect Google Calendar in claude.ai Settings → Connectors.";
+    if(c==="server_not_connected"||c==="selection_required"||c==="server_not_found") return "Google Calendar isn’t connected. Add it in claude.ai Settings → Connectors.";
+    if(c==="not_in_manifest"||c==="approval_required"||c==="consent_required") return "Calendar access isn’t allowed for this page. Allow it in the page’s permissions, then try again.";
+    if(c==="blocked_by_policy") return "Your organization blocks this calendar action.";
+    if(c==="tool_error") return "Google Calendar refused this: "+String((e&&e.message)||"").slice(0,160);
+    if(c==="server_unavailable"||c==="upstream_error"||c==="rate_limited"||c==="cancelled") return "Couldn’t reach Google Calendar. Try again in a moment.";
+    return "Calendar isn’t available here.";
+  }
+  var ICON={
+    cal:'<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>',
+    refresh:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.5-5.8M20 4v4.5h-4.5"/></svg>',
+    open:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v4.5a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 4 18.5v-11A1.5 1.5 0 0 1 5.5 6H10"/></svg>',
+    up:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 15l6-6 6 6"/></svg>'
+  };
+  function calHtml(id){
+    var c=calState(id), L=links[id], eid=esc(id);
+    if(!mcp||!db) return '<div id="cal-'+eid+'"></div>';
+    var title='<span class="ct">'+ICON.cal+'Calendar event</span>';
+    if(!c.open){
+      return '<div class="calcard shut" id="cal-'+eid+'"><div class="calhead">'+title+'<button type="button" class="btn sm" data-cal="edit" data-id="'+eid+'"'+(canWrite===false?" disabled":"")+'>Edit event</button></div></div>';
+    }
+    var link=(c.ev&&c.ev.run&&/^https:\/\//.test(c.ev.run.link||""))?c.ev.run.link:"";
+    var h='<div class="calcard" id="cal-'+eid+'"><div class="calhead">'+title;
+    h+='<button type="button" class="ibtn" data-cal="refresh" data-id="'+eid+'" aria-label="Refresh from calendar" title="Refresh">'+ICON.refresh+'</button>';
+    if(link) h+='<a class="ibtn" href="'+esc(link)+'" target="_blank" rel="noopener" aria-label="Open in Google Calendar" title="Open in Calendar">'+ICON.open+'</a>';
+    h+='<button type="button" class="ibtn" data-cal="collapse" data-id="'+eid+'" aria-label="Collapse" title="Collapse">'+ICON.up+'</button></div><div class="calbody">';
+    if(c.st==="busy"){
+      h+='<div class="mini" role="status">'+esc(c.msg||"Working…")+'</div>';
+    } else if(c.ev&&c.ev.run){
+      var rs=wall(c.ev.run.s), re=wall(c.ev.run.e), kinds=[], k;
+      var d=c.draft||(rs?{date:wallDate(rs),time:pad(rs.h)+":"+pad(rs.mi)}:{date:"",time:""});
+      for(k in KIND_LABEL){ if(k!=="run"&&c.ev[k]) kinds.push(KIND_LABEL[k]); }
+      var dis=(c.confirm||canWrite===false)?" disabled":"";
+      h+='<div class="calnow">'+esc(rs?fmtWall(rs):"")+(re?" – "+pad(re.h)+":"+pad(re.mi):"")+'</div>';
+      if(kinds.length) h+='<div class="mini">Also moves: '+esc(kinds.join(", "))+'</div>';
+      h+='<div class="row2"><div class="fld"><label for="cd-'+eid+'">New day</label><input type="date" id="cd-'+eid+'" data-cal-f="date" data-id="'+eid+'" value="'+esc(d.date)+'"'+dis+'></div>';
+      h+='<div class="fld"><label for="ct-'+eid+'">Start time</label><input type="time" id="ct-'+eid+'" data-cal-f="time" data-id="'+eid+'" value="'+esc(d.time)+'"'+dis+'></div></div>';
+      if(c.confirm&&c.target!=null){
+        h+='<div class="mini">Move to '+esc(fmtWall(wall(wallStr(c.target))))+'?</div>';
+        h+='<div class="actions"><button type="button" class="btn pri sm" data-cal="confirm" data-id="'+eid+'">Confirm</button><button type="button" class="btn sm" data-cal="cancel" data-id="'+eid+'">Cancel</button></div>';
+      } else {
+        h+='<div class="actions"><button type="button" class="btn sm" data-cal="move" data-id="'+eid+'"'+(canWrite===false?" disabled":"")+'>Move event</button></div>';
+      }
+    } else {
+      h+='<div class="actions"><button type="button" class="btn sm" data-cal="'+(L?"refresh":"link")+'" data-id="'+eid+'"'+(canWrite===false?" disabled":"")+'>Try again</button></div>';
+    }
+    if(c.msg&&c.st!=="busy") h+='<div class="mini" role="status">'+esc(c.msg)+'</div>';
+    return h+'</div></div>';
+  }
+  function paintCal(id){
+    var el=document.getElementById("cal-"+id);
+    if(el) el.outerHTML=calHtml(id);
+  }
+  function calDraft(id,f,v){
+    var c=calState(id);
+    if(!c.draft){
+      var rs=c.ev&&c.ev.run?wall(c.ev.run.s):null;
+      c.draft=rs?{date:wallDate(rs),time:pad(rs.h)+":"+pad(rs.mi)}:{date:"",time:""};
+    }
+    c.draft[f]=v;
+  }
+  function calOpen(id){
+    var c=calState(id);
+    c.confirm=false; c.target=null; c.msg=""; c.tried=false; c.draft=null; c.open=false;
+    paintCal(id);
+  }
+  function calLinksChanged(){}
+  function calEdit(id){
+    var c=calState(id);
+    if(c.st==="busy") return;
+    c.open=true;
+    if(c.ev&&c.ev.run){ paintCal(id); return; }
+    if(links[id]) calRefresh(id); else calLink(id);
+  }
+  function calAct(act,id){
+    var c=calState(id);
+    if(act==="edit") calEdit(id);
+    else if(act==="collapse"){ c.open=false; c.confirm=false; c.target=null; c.msg=""; paintCal(id); }
+    else if(act==="link") calLink(id);
+    else if(act==="refresh") calRefresh(id);
+    else if(act==="move") calStartMove(id);
+    else if(act==="confirm") calConfirm(id);
+    else if(act==="cancel"){ c.confirm=false; c.target=null; c.msg=""; paintCal(id); }
+  }
+  function calRefresh(id){
+    var c=calState(id), L=links[id];
+    if(!mcp||!L){ paintCal(id); return Promise.resolve(); }
+    if(c.st==="busy") return Promise.resolve();
+    c.st="busy"; c.tried=true; c.msg="Reading your calendar…"; paintCal(id);
+    var kinds=Object.keys(L.ids||{}), out={}, firstErr=null;
+    return Promise.all(kinds.map(function(k){
+      return mcp.callTool(CAL_SERVER,"get_event",{calendarId:L.calendarId||CAL_ID,eventId:L.ids[k]},{cache:false}).then(function(r){
+        var p=r&&r.payload;
+        if(p&&p.id&&p.start&&p.start.dateTime&&p.status!=="cancelled") out[k]=evFrom(p);
+      }).catch(function(e){ if(!firstErr) firstErr=e; });
+    })).then(function(){
+      c.st="idle"; c.draft=null; c.confirm=false; c.target=null;
+      if(out.run){ c.ev=out; c.msg=""; }
+      else { c.ev=null; c.msg=firstErr?calErr(firstErr):"This run’s calendar event wasn’t found. It may have been deleted."; }
+      paintCal(id);
+    });
+  }
+  function calLink(id){
+    var c=calState(id), m=metas[id];
+    if(!mcp||!db||!m||c.st==="busy"||canWrite===false) return;
+    var mon=addDays(START,(m.week-1)*7);
+    c.st="busy"; c.msg="Looking in your Running calendar…"; paintCal(id);
+    mcp.callTool(CAL_SERVER,"list_events",{calendarId:CAL_ID,startTime:iso(mon)+"T00:00:00",endTime:iso(addDays(mon,7))+"T00:00:00",orderBy:"startTime",pageSize:100},{cache:false}).then(function(r){
+      var p=r&&r.payload, evs=(p&&p.events)||[];
+      var mt=matchRun(m.week,m.dayId,evs);
+      if(!mt){ c.st="idle"; c.msg="No matching event for this run in the Running calendar."; paintCal(id); return; }
+      var ids={}, k;
+      for(k in mt){ if(mt[k]) ids[k]=mt[k].id; }
+      var rec={calendarId:CAL_ID,ids:ids,off:calOffsets(mt),linkedAt:new Date().toISOString()};
+      return db.doc("links/"+id).set(rec).then(function(){
+        links[id]=rec; c.ev={};
+        for(k in mt){ if(mt[k]) c.ev[k]=evFrom(mt[k]); }
+        c.st="idle"; c.draft=null; c.msg=""; paintCal(id);
+      }).catch(function(){
+        c.st="idle"; c.msg="Couldn’t save the link. Try again."; paintCal(id);
+      });
+    }).catch(function(e){ c.st="idle"; c.msg=calErr(e); paintCal(id); });
+  }
+  function calStartMove(id){
+    var c=calState(id);
+    if(!c.ev||!c.ev.run||canWrite===false) return;
+    var rs=wall(c.ev.run.s); if(!rs) return;
+    var d=c.draft||{date:wallDate(rs),time:pad(rs.h)+":"+pad(rs.mi)};
+    var dm=/^(\d{4})-(\d{2})-(\d{2})$/.exec(d.date||""), tm=/^(\d{2}):(\d{2})$/.exec(d.time||"");
+    if(!dm||!tm){ c.msg="Pick a day and a start time."; paintCal(id); return; }
+    var target=Date.UTC(+dm[1],+dm[2]-1,+dm[3],+tm[1],+tm[2]);
+    if(target===wallMs(rs)){ c.msg="The run is already at that time."; paintCal(id); return; }
+    c.target=target; c.confirm=true; c.msg=""; paintCal(id);
+  }
+  function calConfirm(id){
+    var c=calState(id), L=links[id];
+    if(!mcp||!c.confirm||c.target==null||!c.ev||!L||c.st==="busy"||canWrite===false) return;
+    var order=["run","log","breakfast","prep"].filter(function(k){ return c.ev[k]&&(k==="run"||(L.off&&L.off[k]!==undefined)); });
+    var off=L.off||{}, target=c.target, done=[], failed=null;
+    c.st="busy"; c.confirm=false; c.msg="Moving…"; paintCal(id);
+    var chain=Promise.resolve();
+    order.forEach(function(k){
+      chain=chain.then(function(){
+        if(failed) return;
+        var ev=c.ev[k], ws=wall(ev.s), we=wall(ev.e);
+        if(!ws||!we){ failed={k:k,e:{code:"bad_request"}}; return; }
+        var ns=target+(k==="run"?0:off[k]), dur=wallMs(we)-wallMs(ws);
+        return mcp.callTool(CAL_SERVER,"update_event",{calendarId:L.calendarId||CAL_ID,eventId:ev.id,startTime:wallStr(ns),endTime:wallStr(ns+dur),notificationLevel:"NONE"}).then(function(){
+          done.push(k);
+        }).catch(function(e){ failed={k:k,e:e}; });
+      });
+    });
+    chain.then(function(){
+      c.st="idle";
+      return calRefresh(id);
+    }).then(function(){
+      if(failed){
+        var code=failed.e&&failed.e.code, amb=(code==="server_unavailable"||code==="upstream_error"||code==="cancelled");
+        c.msg=(done.length?"Moved "+done.length+" of "+order.length+". ":"")+"Couldn’t move the "+KIND_LABEL[failed.k]+". "+calErr(failed.e)+(amb?" It may still have gone through, so check the times above.":"");
+      } else if(c.ev){
+        c.msg="Moved. "+done.length+" calendar event"+(done.length===1?"":"s")+" updated.";
+      } else {
+        c.msg="Moved, but the calendar couldn’t be read back. "+c.msg;
+      }
+      paintCal(id);
+    });
+  }
+
+  // ---- Calendar sync: make the Running calendar match the plan (weeks 2–20) ----
+  var LOGQ="Log the run: what/when/how much you ate and drank, stomach (0-5), energy, RPE (1-10), shoes/kit, anything to change.";
+  var sync={st:"idle",ops:[],done:0,msg:"",extra:0};
+  function asc(s){return String(s).replace(/×/g,"x").replace(/–/g,"-").replace(/’/g,"'");}
+  function msStr(ms){return wallStr(ms);}
+  function desiredWeek(w){
+    var days=weekDays(w), hdr="Week "+w+"/21 ("+phase(w)+"). ", out={runs:[],logs:[]}, i, d, k, easy, title, desc, mins, st, en;
+    for(i=0;i<7;i++){
+      d=days[i]; if(!d.id||d.id==="sun") continue;
+      k=d.k; easy=!!(d.tags&&d.tags[0]==="Calisthenics");
+      if(easy){
+        title="RUN "+k+" km easy + calisthenics - W"+w;
+        desc=hdr+(d.id==="mon"?"Easy recovery "+k+" km after the long run (~5:50-6:20/km), then calisthenics.":
+                  d.id==="fri"?"Easy "+k+" km, then legs-light calisthenics. Rest day tomorrow.":
+                  "Easy "+k+" km (~5:50-6:20/km, conversational), then calisthenics.");
+        mins=Math.floor(k*6.2)+40;
+      } else {
+        title="RUN "+k+" km workout - W"+w;
+        desc=hdr+asc(d.d)+" Paces are starting guesses; adjust by effort.";
+        mins=Math.floor(k*5.9);
+      }
+      st=Date.UTC(d.date.getFullYear(),d.date.getMonth(),d.date.getDate(),12,15); en=st+mins*60000;
+      out.runs.push({title:title,desc:desc,sMs:st,eMs:en,s:msStr(st),e:msStr(en)});
+      out.logs.push({title:"LOG: "+title.split(" - ")[0].replace("RUN ","")+" fueling and notes",desc:LOGQ,sMs:en,eMs:en+15*60000,s:msStr(en),e:msStr(en+15*60000)});
+    }
+    return out;
+  }
+  function classify(w,evs){
+    var mon=addDays(START,(w-1)*7), sunIso=iso(addDays(mon,6)), res={runs:[],logs:[]}, i, e, s, a;
+    for(i=0;i<evs.length;i++){
+      e=evs[i]; s=String((e&&e.summary)||""); a=evStart(e);
+      if(!a||e.status==="cancelled") continue;
+      if(wallDate(wall(e.start.dateTime))===sunIso) continue;
+      if(sw(s,"RUN ")&&ew(s," - W"+w)) res.runs.push(e);
+      else if(sw(s,"LOG:")) res.logs.push(e);
+    }
+    res.runs.sort(function(x,y){return evStart(x)-evStart(y);});
+    res.logs.sort(function(x,y){return evStart(x)-evStart(y);});
+    return res;
+  }
+  function evStart(e){var w=evWall(e,"start"); return w?wallMs(w):0;}
+  function evEnd(e){var w=evWall(e,"end"); return w?wallMs(w):0;}
+  function evSame(e,want){
+    return String(e.summary||"")===want.title && evStart(e)===want.sMs && evEnd(e)===want.eMs && String(e.description||"").trim()===want.desc;
+  }
+  function planKind(existing,desired,kind){
+    var ex=existing.slice(), de=[], ops=[], i, j, hit;
+    for(i=0;i<desired.length;i++){
+      hit=-1; for(j=0;j<ex.length;j++){ if(evSame(ex[j],desired[i])){hit=j;break;} }
+      if(hit>=0) ex.splice(hit,1); else de.push(desired[i]);
+    }
+    for(i=0;i<de.length;i++) ops.push(i<ex.length?{op:"update",kind:kind,id:ex[i].id,want:de[i]}:{op:"create",kind:kind,want:de[i]});
+    return {ops:ops,extra:Math.max(0,ex.length-de.length)};
+  }
+  function syncHtml(){
+    var s=sync, h="", n=s.ops.length, u=0, c=0, i;
+    if(!mcp||!db||canWrite===false) return '<p>Need the plan in a new calendar? Download the file, then in Google Calendar choose Settings, Import &amp; export. Your current Running calendar is already up to date, so importing into it would create duplicates.</p><div class="actions"><a class="btn" href="marathon-plan.ics" download>Download calendar file</a></div>';
+    for(i=0;i<n;i++){ if(s.ops[i].op==="update") u++; else c++; }
+    if(s.st==="idle") h+='<p>Make your Running calendar match the current plan for weeks 2–20. It shows what would change before anything is edited.</p><div class="actions"><button type="button" class="btn" data-sync="check">Check calendar</button></div>';
+    else if(s.st==="checking") h+='<div class="mini" role="status">'+esc(s.msg)+'</div>';
+    else if(s.st==="clean") h+='<p>The calendar already matches the plan.</p><div class="actions"><button type="button" class="btn" data-sync="check">Check again</button></div>';
+    else if(s.st==="ready") h+='<p>'+n+' changes found: '+u+' events to update and '+c+' to add, across weeks 2–20. Sunday long runs aren’t touched.'+(s.extra?' '+s.extra+' extra event'+(s.extra===1?'':'s')+' will be left alone.':'')+'</p><div class="actions"><button type="button" class="btn pri" data-sync="apply">Apply changes</button><button type="button" class="btn" data-sync="cancel">Cancel</button></div>';
+    else if(s.st==="applying") h+='<div class="mini" role="status">'+esc(s.msg)+'</div>';
+    else if(s.st==="applied") h+='<p>'+esc(s.msg)+'</p><div class="actions"><button type="button" class="btn" data-sync="check">Check again</button></div>';
+    else if(s.st==="error") h+='<p>'+esc(s.msg)+'</p><div class="actions"><button type="button" class="btn" data-sync="check">Check again</button></div>';
+    return h;
+  }
+  function paintSync(){ var el=document.getElementById("sync-body"); if(el) el.innerHTML=syncHtml(); }
+  function syncAct(a){
+    if(a==="check") syncCheck(); else if(a==="apply") syncApply();
+    else if(a==="cancel"){ sync={st:"idle",ops:[],done:0,msg:"",extra:0}; paintSync(); }
+  }
+  function syncCheck(){
+    if(!mcp||!db||sync.st==="checking"||sync.st==="applying") return;
+    sync={st:"checking",ops:[],done:0,msg:"Reading your calendar… 0 of 19 weeks",extra:0}; paintSync();
+    var ops=[], extra=0, w=2;
+    function next(){
+      if(w>20){ sync.ops=ops; sync.extra=extra; sync.st=ops.length?"ready":"clean"; sync.msg=""; paintSync(); return Promise.resolve(); }
+      var wk=w, mon=addDays(START,(wk-1)*7);
+      return mcp.callTool(CAL_SERVER,"list_events",{calendarId:CAL_ID,startTime:iso(mon)+"T00:00:00",endTime:iso(addDays(mon,7))+"T00:00:00",orderBy:"startTime",pageSize:100},{cache:false}).then(function(r){
+        var evs=(r&&r.payload&&r.payload.events)||[], cl=classify(wk,evs), de=desiredWeek(wk);
+        var a=planKind(cl.runs,de.runs,"run"), b=planKind(cl.logs,de.logs,"log");
+        ops=ops.concat(a.ops,b.ops); extra+=a.extra+b.extra;
+        sync.msg="Reading your calendar… "+(wk-1)+" of 19 weeks"; paintSync();
+        w++; return next();
+      });
+    }
+    next().catch(function(e){ sync={st:"error",ops:[],done:0,msg:calErr(e),extra:0}; paintSync(); });
+  }
+  function syncApply(){
+    if(sync.st!=="ready"||!mcp||!db) return;
+    var ops=sync.ops, total=ops.length, i=0, extra=sync.extra;
+    sync.st="applying"; sync.done=0; sync.msg="Applying changes… 0 of "+total; paintSync();
+    function step(){
+      if(i>=total) return Promise.resolve();
+      var o=ops[i], a={calendarId:CAL_ID,summary:o.want.title,description:o.want.desc,startTime:o.want.s,endTime:o.want.e,notificationLevel:"NONE"};
+      if(o.op==="update") a.eventId=o.id;
+      return mcp.callTool(CAL_SERVER,o.op==="update"?"update_event":"create_event",a).then(function(r){
+        var p=r&&r.payload, w=p&&p.start&&evWall(p,"start");
+        if(w&&wallMs(w)!==o.want.sMs) throw {code:"time_mismatch"};
+        i++; sync.done=i; sync.msg="Applying changes… "+i+" of "+total; paintSync();
+        return step();
+      });
+    }
+    step().then(function(){
+      return cleanLinks().then(function(){
+        sync={st:"applied",ops:[],done:total,msg:"Done. "+total+" calendar events updated or added. Run links for weeks 2–20 were reset, so tap Edit event on a run to link it again.",extra:0};
+        paintSync();
+      });
+    }).catch(function(e){
+      var code=e&&e.code, amb=(code==="server_unavailable"||code==="upstream_error"||code==="cancelled");
+      sync={st:"error",ops:[],done:i,msg:"Stopped after "+i+" of "+total+" changes. "+(code==="time_mismatch"?"Google Calendar saved a different time than planned, so I stopped. Check the last event it touched.":calErr(e))+(amb?" The last change may still have gone through.":"")+" Tap Check again to continue.",extra:0};
+      paintSync();
+    });
+  }
+  function cleanLinks(){
+    var ids=Object.keys(links).filter(function(k){ var m=/^w(\d+)-/.exec(k); return m&&+m[1]>=2; });
+    return Promise.all(ids.map(function(k){ return db.doc("links/"+k).delete().then(function(){ delete links[k]; delete cal[k]; }).catch(function(){}); }));
+  }
+
+  // save
+  function buildRecord(id,skip){
+    var m=metas[id], v=valuesFor(id);
+    return {
+      week:m.week, day:m.dayId, date:m.iso, plannedKm:m.plannedKm==null?null:m.plannedKm,
+      done:!skip, skipped:!!skip,
+      km: skip?null:parseNum(v.km),
+      time: skip?"":String(v.time||"").trim(),
+      sec: skip?null:parseTime(v.time),
+      effort: v.effort===undefined?null:v.effort,
+      stomach: v.stomach===undefined?null:v.stomach,
+      notes: String(v.notes||"").trim(),
+      updatedAt: new Date().toISOString()
+    };
+  }
+  function save(id,skip){
+    if(!db||saving[id]||canWrite===false) return;
+    var rec=buildRecord(id,skip);
+    if(!skip&&!(rec.km>0)){ setStatus(id,"Add the distance first."); return; }
+    if(!skip&&rec.time&&rec.sec==null){ setStatus(id,"Time not understood. "+TIME_HINT+"."); return; }
+    saving[id]=true; setStatus(id,"Saving…");
+    db.doc("runs/"+id).set(rec).then(function(){
+      saving[id]=false; logs[id]=rec; delete drafts[id]; delete status[id]; openId=null;
+      renderAll();
+    }).catch(function(e){
+      saving[id]=false;
+      var c=e&&e.code, msg="Couldn’t save. Try again.";
+      if(c==="invalid_argument"){ canWrite=false; msg="This page is read-only for you."; renderNotice(); }
+      else if(c==="quota_exceeded") msg="The page’s storage is full.";
+      else if(c==="unavailable"||c==="resource_exhausted") msg="Couldn’t reach storage. Try again in a moment.";
+      setStatus(id,msg);
+    });
+  }
+
+  // csv
+  function csvCell(v){
+    var s=String(v==null?"":v);
+    if(/^[=+\-@]/.test(s)) s="'"+s;
+    return /[",\r\n]/.test(s)?'"'+s.replace(/"/g,'""')+'"':s;
+  }
+  function exportCsv(){
+    var msg=document.getElementById("expmsg");
+    if(!dl) return;
+    var rows=[], k;
+    for(k in logs) rows.push(logs[k]);
+    if(!rows.length){ msg.textContent="Nothing logged yet."; return; }
+    rows.sort(function(a,b){return (a.week-b.week)||((ORDER[a.day]||0)-(ORDER[b.day]||0));});
+    var lines=[["date","week","day","planned_km","status","km","time","pace_min_per_km","effort_1_5","stomach","notes"].join(",")];
+    rows.forEach(function(r){
+      lines.push([r.date,r.week,r.day,r.plannedKm,r.done?"done":"skipped",r.km,r.time,fmtPace(r.sec,r.km),r.effort,r.stomach,r.notes].map(csvCell).join(","));
+    });
+    dl.save({filename:"marathon-log.csv",data:lines.join("\r\n")}).then(function(){
+      msg.textContent="Saved.";
+    }).catch(function(e){
+      var c=e&&e.code;
+      msg.textContent = c==="declined" ? "" : (c==="host_unavailable" ? "This app can’t save files. Open the page in a browser to export." : "Export isn’t available here.");
+    });
+  }
+
+  // events
+  document.querySelector(".tabs").addEventListener("click",function(e){
+    var b=e.target.closest(".tab"); if(!b) return;
+    setTab(b.getAttribute("data-t"));
+  });
+  document.getElementById("chips").addEventListener("click",function(e){
+    var b=e.target.closest(".chip"); if(!b) return;
+    sel=parseInt(b.getAttribute("data-w"),10); openId=null;
+    writeHash(); renderAll();
+  });
+  var card=document.getElementById("card");
+  card.addEventListener("click",function(e){
+    var t=e.target, b;
+    if((b=t.closest("[data-open]"))){
+      var id=b.getAttribute("data-open");
+      openId=(openId===id)?null:id;
+      renderCard();
+      if(openId) calOpen(openId);
+      if(openId){ var p=document.getElementById("log-"+openId); if(p&&p.scrollIntoView) p.scrollIntoView({block:"nearest"}); }
+      return;
+    }
+    else if((b=t.closest("[data-chip]"))){
+      var cid=b.getAttribute("data-id"), f=b.getAttribute("data-chip"), val=b.getAttribute("data-val");
+      if(f==="effort") val=Number(val);
+      var dr=drafts[cid]||(drafts[cid]={});
+      var curv=valuesFor(cid)[f];
+      dr[f]=(curv===val)?null:val;
+      var sibs=b.parentElement.querySelectorAll("[data-chip]"), i, sv;
+      for(i=0;i<sibs.length;i++){ sv=sibs[i].getAttribute("data-val"); if(f==="effort") sv=Number(sv); sibs[i].classList.toggle("sel",sv===dr[f]); }
+      return;
+    }
+    else if((b=t.closest("[data-cal]"))){ calAct(b.getAttribute("data-cal"),b.getAttribute("data-id")); return; }
+    else if((b=t.closest("[data-save]"))){ save(b.getAttribute("data-save"),false); return; }
+    else if((b=t.closest("[data-skip]"))){ save(b.getAttribute("data-skip"),true); return; }
+    else return;
+  });
+  card.addEventListener("input",function(e){
+    var t=e.target;
+    if(t.getAttribute&&t.getAttribute("data-cal-f")){ calDraft(t.getAttribute("data-id"),t.getAttribute("data-cal-f"),t.value); return; }
+    if(!t.getAttribute||!t.getAttribute("data-f")) return;
+    var id=t.getAttribute("data-id"), f=t.getAttribute("data-f");
+    (drafts[id]||(drafts[id]={}))[f]=t.value;
+    if(f==="km"||f==="time"){
+      var p=document.getElementById("pace-"+id);
+      if(p) p.textContent=paceText(valuesFor(id));
+    }
+  });
+  document.addEventListener("focusin",function(e){
+    if(e.target&&/^(INPUT|TEXTAREA)$/.test(e.target.tagName)) document.body.classList.add("kb");
+  });
+  document.addEventListener("focusout",function(){
+    setTimeout(function(){
+      if(!typing()) document.body.classList.remove("kb");
+      if(pendingRender&&!typing()){pendingRender=false;renderAll();}
+    },80);
+  });
+  document.getElementById("tab-log").addEventListener("click",function(e){
+    var b=e.target.closest("[data-go]");
+    if(b){ goRun(b.getAttribute("data-go")); return; }
+    b=e.target.closest("[data-sync]");
+    if(b){ syncAct(b.getAttribute("data-sync")); return; }
+    if(e.target.closest("[data-act='toplan']")) setTab("plan");
+  });
+  document.getElementById("tab-race").addEventListener("click",function(e){
+    if(e.target.closest("[data-act='raceweek']")){ sel=21; setTab("plan"); }
+  });
+  document.getElementById("exp").addEventListener("click",exportCsv);
+  window.addEventListener("hashchange",function(){
+    var s=parseHash(); if(!s) return;
+    tab=s.tab; if(s.week) sel=s.week; openId=null; applyTab();
+  });
+
+  var h0=parseHash();
+  if(h0){ tab=h0.tab; if(h0.week) sel=h0.week; }
+  applyTab();
+
+  // capabilities: the page works without them and lights up when they resolve
+  if(window.claude&&window.claude.use){
+    window.claude.use("db").then(function(d){
+      if(!d){ dbState="none"; renderAll(); return; }
+      db=d;
+      var timer=setTimeout(function(){ if(dbState==="connecting"){dbState="slow";renderNotice();} },10000);
+      db.collection("runs").onSnapshot(function(snap){
+        clearTimeout(timer);
+        var next={};
+        snap.docs.forEach(function(s){ next[s.id]=s.data(); });
+        logs=next;
+        if(!snap.metadata.fromCache) dbState="ready";
+        scheduleRender();
+      },function(){
+        clearTimeout(timer); dbState="error"; renderNotice();
+      });
+      db.collection("links").onSnapshot(function(snap){
+        var nl={};
+        snap.docs.forEach(function(s){ nl[s.id]=s.data(); });
+        links=nl;
+        calLinksChanged();
+      },function(){});
+      renderAll();
+    }).catch(function(){ dbState="none"; renderNotice(); });
+
+    window.claude.use("user").then(function(u){
+      if(!u||!u.canEdit) return;
+      return Promise.resolve(u.canEdit()).then(function(v){
+        if(v===false){ canWrite=false; renderAll(); }
+      });
+    }).catch(function(){});
+
+    window.claude.use("downloads").then(function(d){
+      if(!d) return;
+      dl=d; document.getElementById("exp").hidden=false;
+    }).catch(function(){});
+
+    window.claude.use("mcp").then(function(m){
+      if(!m){ paintSync(); return; }
+      mcp=m;
+      paintSync();
+      if(openId) paintCal(openId);
+    }).catch(function(){});
+  } else {
+    dbState="none"; renderNotice();
+  }
+})();
+</script>
+<script>
+(function(){
+  var WARM="Warm-up (5 min)";
+  var S={
+    A:{name:"Session A · Pull focus", warm:"Cat-cow 1x10; dead hang 2x20 s; scapular pull-ups 2x8; scapular push-ups 2x10",
+      rows:[
+        ["Incline push-ups, hands on high arches","2 × 12","45 s"],
+        ["Pull-ups","5 × 5","90 s"],
+        ["Inverted rows","3 × 8","75 s"],
+        ["Chin-ups (palms facing you)","3 × 5","90 s"],
+        ["Hanging knee raises, straight legs when ready","3 × 8–12","45 s"],
+        ["Side plank","2 × 20–30 s each side","30 s"],
+        ["Split squats, easy","2 × 8 each leg","45 s"]
+      ]},
+    B:{name:"Session B · Push focus", warm:"Cat-cow 1x10; dead hang 2x20 s; scapular pull-ups 2x8; scapular push-ups 2x10",
+      rows:[
+        ["Incline push-ups, hands on high arches","3 × 12","60 s"],
+        ["Pike push-ups, feet elevated","4 × 6–10","90 s"],
+        ["Dips","3 × 8","90 s"],
+        ["Pull-ups","3 × 5","90 s"],
+        ["Inverted rows","2 × 8","60 s"],
+        ["L-sit tuck hold on the low arches","4 × 10–15 s","45 s"],
+        ["Incline bench leg raises","3 × 15","45 s"],
+        ["Step-ups, then calf raises on a step","2 × 8 each leg, 2 × 12","45 s"]
+      ]}
+  };
+  var body=document.getElementById("str-body"); if(!body) return;
+  function esc2(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");}
+  function text(k){
+    var s=S[k], t=s.name+"\n"+WARM+": "+s.warm+"\n";
+    s.rows.forEach(function(r,i){ t+=(i+1)+". "+r[0]+" - "+r[1]+", rest "+r[2]+"\n"; });
+    return t;
+  }
+  var h="";
+  ["A","B"].forEach(function(k){
+    var s=S[k];
+    h+='<details style="margin-top:12px"><summary style="font-weight:600;font-size:15px;cursor:pointer;min-height:44px;display:flex;align-items:center">'+esc2(s.name)+'</summary>';
+    h+='<div class="mini" style="margin-top:0">'+esc2(WARM+": "+s.warm)+'</div><ol style="margin:8px 0 0;padding-left:22px;font-size:15px">';
+    s.rows.forEach(function(r){ h+='<li style="margin:6px 0">'+esc2(r[0])+'<div class="mini" style="margin-top:2px">'+esc2(r[1]+" · rest "+r[2])+'</div></li>'; });
+    h+='</ol><div class="actions"><button type="button" class="btn" data-copy="'+k+'">Copy for Garmin</button></div><div class="mini" id="str-msg-'+k+'" role="status"></div></details>';
+  });
+  h+='<p class="mini" style="margin-top:12px">Progress: when every set hits the top of its range for two sessions in a row, lower for 3 seconds on each rep. Only then think about harder versions. In Garmin Connect: Training, Workouts, Create, Strength.</p>';
+  body.innerHTML=h;
+  body.addEventListener("click",function(e){
+    var b=e.target.closest&&e.target.closest("[data-copy]"); if(!b) return;
+    var k=b.getAttribute("data-copy"), m=document.getElementById("str-msg-"+k), t=text(k);
+    function done(ok){ if(m) m.textContent=ok?"Copied.":"Couldn’t copy. Select the list and copy it by hand."; }
+    try{ navigator.clipboard.writeText(t).then(function(){done(true);},function(){done(false);}); }catch(err){ done(false); }
+  });
+})();
+</script>
+<script>
+(function(){
+  var msg=document.getElementById("expmsg");
+  function say(t){ if(msg) msg.textContent=t; }
+  var bk=document.getElementById("bk"), rs=document.getElementById("rs"), rsf=document.getElementById("rsf");
+  if(!bk||!window.__store) return;
+  bk.addEventListener("click",function(){
+    window.__store.all("runs").then(function(rows){
+      var d=new Date(), p=function(n){return String(n).padStart(2,"0");};
+      var name="marathon-backup-"+d.getFullYear()+p(d.getMonth()+1)+p(d.getDate())+".json";
+      return window.claude.use("downloads").then(function(dl){ return dl.save({filename:name,data:JSON.stringify({app:"marathon-plan",runs:rows},null,1),type:"application/json"}); }).then(function(){ say("Saved "+rows.length+" runs to "+name+"."); });
+    }).catch(function(){ say("Couldn’t save the backup."); });
+  });
+  rs.addEventListener("click",function(){ rsf.click(); });
+  rsf.addEventListener("change",function(){
+    var f=rsf.files&&rsf.files[0]; if(!f) return;
+    var r=new FileReader();
+    r.onload=function(){
+      try{
+        var j=JSON.parse(r.result), rows=(j&&j.runs)||[];
+        rows=rows.filter(function(x){ return x&&/^w\d+-[a-z]+$/.test(String(x.id))&&x.data&&typeof x.data==="object"; });
+        if(!rows.length){ say("That file has no runs in it."); return; }
+        window.__store.setMany("runs",rows).then(function(){ say("Restored "+rows.length+" runs."); });
+      }catch(e){ say("That file isn’t a backup I can read."); }
+      rsf.value="";
+    };
+    r.readAsText(f);
+  });
+})();
+if("serviceWorker" in navigator){ window.addEventListener("load",function(){ navigator.serviceWorker.register("sw.js").catch(function(){}); }); }
+</script>
+
+</body></html>
